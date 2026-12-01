@@ -181,7 +181,13 @@ function dueItems(){
   ag.tareas.forEach(function(x){ (x.videos || []).forEach(function(id){ linked[id] = 1; }); });
   ag.videos.forEach(function(v){ if(!linked[v.id] && v.fecha <= t && v.fecha >= old && addDays(v.fecha, 1) >= grace) items.push({kind:"vid", id:v.id, x:v, sort:addDays(v.fecha, 1)+"2"}); });
   autoItems().forEach(function(it){ it.sort = it.x.entrega + "1"; items.push(it); });
-  items.sort(function(a, b){ return a.sort < b.sort ? -1 : a.sort > b.sort ? 1 : 0; });
+  /* Primero lo de hoy (y lo atrasado cuyo examen todavía no pasó); después lo atrasado de lo que ya pasó. */
+  items.forEach(function(it){
+    var due = it.kind === "task" ? (it.x.entrega || it.x.fecha) : addDays(it.x.fecha, 1), tm = it.kind === "task" && it.x.tema ? temaById(it.x.tema) : null;
+    var upcoming = (tm && tm.fecha_examen && tm.fecha_examen >= t) || (it.kind === "task" && it.x.tema && ag.tareas.some(function(o){ return o.tema === it.x.tema && (o.entrega || o.fecha) >= t; }));   /* o hay otra tarea del mismo tema para hoy o más adelante */
+    it.p = (due >= t || upcoming) ? 0 : 1;
+  });
+  items.sort(function(a, b){ return a.p - b.p || (a.sort < b.sort ? -1 : a.sort > b.sort ? 1 : 0); });
   return items;
 }
 function knownCount(){ return Object.keys(S.home.known).length; }
