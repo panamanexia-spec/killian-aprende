@@ -1,0 +1,686 @@
+{
+  "tipo": "tema",
+  "id": "soc-actividades-economicas",
+  "titulo": "Las actividades económicas",
+  "titulo_es": "Las actividades económicas",
+  "materia": "Ciencias Sociales",
+  "idioma": "es",
+  "fecha_examen": "2026-12-03",
+  "preguntas_por_ronda": 20,
+  "subtemas": [
+    "concepto",
+    "clasificacion",
+    "agricultura",
+    "ganaderia",
+    "comercio",
+    "industria",
+    "pesca",
+    "glosario"
+  ],
+  "vocabulario_pregunta_es": "¿Qué es o qué significa?",
+  "resumen": [
+    {
+      "en": "PARTE 1: Las actividades económicas",
+      "es": "Lee despacito 👇",
+      "emoji": "🟦"
+    },
+    {
+      "en": "Las actividades económicas son el trabajo o labor que realiza una persona en una determinada profesión, con el fin de obtener bienes, productos o servicios.",
+      "es": "Es el trabajo de cada persona.",
+      "emoji": "💼"
+    },
+    {
+      "en": "Las actividades económicas le permiten a las personas satisfacer sus necesidades, como la alimentación, la vivienda y la educación.",
+      "es": "Sirven para vivir bien.",
+      "emoji": "🏠"
+    },
+    {
+      "en": "Respuesta modelo de 3 oraciones: Una actividad económica es el trabajo que realiza una persona en su profesión. Sirve para obtener bienes y servicios. Por ejemplo, ayuda a cubrir la alimentación y la vivienda.",
+      "es": "Así se responde completo.",
+      "emoji": "✍️"
+    },
+    {
+      "en": "PARTE 2: Rural o urbano",
+      "es": "Truco: Rural = campo. Urbano = ciudad.",
+      "emoji": "🟩"
+    },
+    {
+      "en": "Las actividades económicas se clasifican según los recursos que posee el corregimiento: pueden ser rurales o urbanas.",
+      "es": "Depende de dónde vives.",
+      "emoji": "🗺️"
+    },
+    {
+      "en": "En los corregimientos rurales se realizan actividades agrícolas, cría de aves de corral, actividades pesqueras y actividades ganaderas.",
+      "es": "Rural = campo: siembra, animales, pesca.",
+      "emoji": "🌾"
+    },
+    {
+      "en": "En los corregimientos urbanos se realizan actividades comerciales, actividades de servicio y actividades industriales.",
+      "es": "Urbano = ciudad: tiendas, servicios, fábricas.",
+      "emoji": "🏙️"
+    },
+    {
+      "en": "Respuesta modelo de 3 oraciones: Según los recursos que posee el corregimiento, se clasifican en rurales y urbanas. Las rurales son agrícolas, ganaderas y pesqueras. Las urbanas son comerciales, de servicio e industriales.",
+      "es": "Así se responde completo.",
+      "emoji": "✍️"
+    },
+    {
+      "en": "PARTE 3: La agricultura",
+      "es": "Lee despacito 👇",
+      "emoji": "🟨"
+    },
+    {
+      "en": "La agricultura es la actividad de sembrar en la tierra para luego cosechar el producto.",
+      "es": "Sembrar y cosechar.",
+      "emoji": "🌱"
+    },
+    {
+      "en": "Algunos de los productos que se siembran son el maíz, el arroz y los frijoles.",
+      "es": "Granos que comemos.",
+      "emoji": "🌽"
+    },
+    {
+      "en": "Las personas que se dedican a realizar actividades agrícolas se llaman agricultores.",
+      "es": "Agricultor = siembra la tierra.",
+      "emoji": "👨‍🌾"
+    },
+    {
+      "en": "Muchos corregimientos rurales de Panamá siembran productos para su propio consumo y también para vender en los mercados.",
+      "es": "Comen parte y venden parte.",
+      "emoji": "🧺"
+    },
+    {
+      "en": "PARTE 4: La ganadería",
+      "es": "Lee despacito 👇",
+      "emoji": "🟧"
+    },
+    {
+      "en": "La ganadería es una actividad económica que consiste en criar y domesticar animales como vacas, cabras y caballos.",
+      "es": "Criar animales.",
+      "emoji": "🐄"
+    },
+    {
+      "en": "De la ganadería se obtienen productos como la carne, la leche y el cuero.",
+      "es": "Carne, leche y cuero.",
+      "emoji": "🧀"
+    },
+    {
+      "en": "Las personas que se dedican a criar ganado se llaman ganaderos o zootecnistas, y la ciencia que estudia la actividad ganadera se llama Zootecnia.",
+      "es": "Ganadero = cría animales. Zootecnia = la ciencia.",
+      "emoji": "🧑‍🔬"
+    },
+    {
+      "en": "Las regiones ganaderas más importantes de Panamá son Chiriquí, Coclé, Veraguas, Colón, Herrera y Los Santos.",
+      "es": "Provincias con mucho ganado.",
+      "emoji": "📍"
+    },
+    {
+      "en": "En Panamá existe la Asociación Nacional de Ganaderos (ANAGAN), un gremio sin fines de lucro que defiende los derechos e intereses de los ganaderos.",
+      "es": "ANAGAN cuida a los ganaderos.",
+      "emoji": "🐮"
+    },
+    {
+      "en": "PARTE 5: Las actividades comerciales",
+      "es": "Lee despacito 👇",
+      "emoji": "🟥"
+    },
+    {
+      "en": "La actividad comercial consiste en la compra y venta de productos y servicios. La persona que se dedica a esta actividad es el comerciante.",
+      "es": "Comprar y vender.",
+      "emoji": "🛒"
+    },
+    {
+      "en": "Las primeras sociedades humanas, como los egipcios, intercambiaban productos con otros pueblos; a esta actividad se le llamó trueque, y así surgió el comercio.",
+      "es": "Trueque = cambiar cosas sin dinero.",
+      "emoji": "🏺"
+    },
+    {
+      "en": "Las abarroterías, los supermercados y las ferreterías son ejemplos de actividades comerciales.",
+      "es": "Tiendas de barrio.",
+      "emoji": "🏪"
+    },
+    {
+      "en": "Por su posición geográfica, Panamá ha sido considerada centro del comercio mundial, sobre todo desde que se construyó el Canal de Panamá.",
+      "es": "Panamá y el comercio del mundo.",
+      "emoji": "🚢"
+    },
+    {
+      "en": "En la provincia de Colón se estableció la Zona Libre de Colón, desde donde se comercia con diversos países.",
+      "es": "Zona Libre = comercio internacional.",
+      "emoji": "📦"
+    },
+    {
+      "en": "PARTE 6: La industria",
+      "es": "Lee despacito 👇",
+      "emoji": "🟪"
+    },
+    {
+      "en": "La industria es el proceso por medio del cual se transforma la materia prima en diferentes productos.",
+      "es": "Transformar materiales en cosas.",
+      "emoji": "🏭"
+    },
+    {
+      "en": "Las personas que se dedican a la actividad industrial se llaman industriales.",
+      "es": "Industrial = trabaja en una fábrica.",
+      "emoji": "👷"
+    },
+    {
+      "en": "En Panamá existen diferentes industrias, como la industria textil, la alimenticia y la de la construcción.",
+      "es": "Comida, ropa, edificios.",
+      "emoji": "🧵"
+    },
+    {
+      "en": "En Panamá existe el Sindicato de Industriales de Panamá (SIP), que representa y defiende los intereses de la industria nacional.",
+      "es": "SIP cuida a los industriales.",
+      "emoji": "🏗️"
+    },
+    {
+      "en": "PARTE 7: La pesca",
+      "es": "Lee despacito 👇",
+      "emoji": "🟫"
+    },
+    {
+      "en": "Panamá tiene costas en el océano Pacífico y en el mar Caribe, lo que le da la ventaja de exportar camarones y langostas.",
+      "es": "Dos mares, mucho pescado.",
+      "emoji": "🦐"
+    },
+    {
+      "en": "La pesca artesanal es la que se realiza en áreas costeras, lagos y ríos, para el consumo de la población.",
+      "es": "Pesca para comer en casa.",
+      "emoji": "🎣"
+    },
+    {
+      "en": "Otras comunidades realizan la actividad pesquera con fines comerciales e industriales, utilizando técnicas e instrumentos de tecnología avanzada.",
+      "es": "Pesca para vender, con barcos grandes.",
+      "emoji": "🚤"
+    },
+    {
+      "en": "PARTE 8: Vocabulario",
+      "es": "Lee despacito 👇",
+      "emoji": "🔤"
+    },
+    {
+      "en": "Materia prima es la sustancia natural o artificial que se transforma industrialmente para crear un producto.",
+      "es": "Lo que se usa para fabricar algo.",
+      "emoji": "🧱"
+    },
+    {
+      "en": "Trueque significa cambiar una cosa por otra.",
+      "es": "Cambiar sin usar dinero.",
+      "emoji": "🔄"
+    },
+    {
+      "en": "Estiércol es el excremento de cualquier animal, usado como abono orgánico para la tierra.",
+      "es": "Abono natural.",
+      "emoji": "💩"
+    },
+    {
+      "en": "El huerto escolar es un espacio dentro de la escuela donde se producen alimentos, desde arar la tierra hasta recoger frutas, verduras y hortalizas.",
+      "es": "Un pequeño jardín de comida en la escuela.",
+      "emoji": "🥕"
+    }
+  ],
+  "lecciones": [
+    {
+      "subtema": "clasificacion",
+      "emoji": "🗺️",
+      "titulo": "¿Rural o urbano?",
+      "pasos": [
+        "Rural = campo: agricultura, ganadería, pesca y cría de aves.",
+        "Urbano = ciudad: comercio, servicios e industria.",
+        "Piensa: ¿esa actividad se hace en el campo o en la ciudad?"
+      ],
+      "truco": "Rural suena a 'ruta al campo'. Urbano suena a 'urbe' (ciudad)."
+    },
+    {
+      "subtema": "concepto",
+      "emoji": "✍️",
+      "titulo": "La respuesta de 3 oraciones",
+      "pasos": [
+        "1) Responde directamente la pregunta.",
+        "2) Explica por qué o cómo es.",
+        "3) Da un ejemplo del libro o de tu corregimiento."
+      ],
+      "truco": "Si la pregunta pide explicar, nunca respondas con una sola palabra."
+    },
+    {
+      "emoji": "🍀",
+      "titulo": "Nunca en blanco",
+      "pasos": [
+        "Lee la pregunta dos veces.",
+        "Si no sabes, escribe tu mejor idea.",
+        "Al final revisa que todas tengan respuesta."
+      ],
+      "truco": "Línea vacía = cero. ¡Siempre escribe algo! ✍️"
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "ae1",
+      "subtema": "concepto",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿Qué son las actividades económicas?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": [
+        "El trabajo o labor que realiza una persona en una determinada profesión, con el fin de obtener bienes, productos o servicios",
+        "Un juego que se juega en la escuela",
+        "Un tipo de examen",
+        "Una fiesta del corregimiento"
+      ],
+      "correcta": "El trabajo o labor que realiza una persona en una determinada profesión, con el fin de obtener bienes, productos o servicios",
+      "explicacion_es": "Las actividades económicas son el trabajo de cada persona para obtener bienes, productos o servicios."
+    },
+    {
+      "id": "ae2",
+      "subtema": "concepto",
+      "tipo": "completar",
+      "pregunta_en": "Las actividades económicas le permiten a las personas satisfacer sus necesidades, como la alimentación, la vivienda y la ______.",
+      "instruccion_es": "Escribe la palabra que falta.",
+      "respuesta": "educación",
+      "aceptadas": ["educacion"],
+      "explicacion_es": "Alimentación, vivienda y educación: necesidades básicas.",
+      "pista_es": "Lo que recibes en la escuela 📚"
+    },
+    {
+      "id": "ae3",
+      "subtema": "concepto",
+      "tipo": "verdadero_falso",
+      "pregunta_en": "Las actividades económicas ayudan a las personas a satisfacer sus necesidades.",
+      "instruccion_es": "¿Es verdadero o falso?",
+      "correcta": true,
+      "explicacion_es": "Verdadero: por eso trabajamos, para cubrir alimentación, vivienda y educación."
+    },
+    {
+      "id": "ae4",
+      "subtema": "clasificacion",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿Según qué se clasifican las actividades económicas de un corregimiento?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": [
+        "Según los recursos que posee el corregimiento",
+        "Según el número de casas",
+        "Según el nombre del colegio",
+        "Según el clima del día"
+      ],
+      "correcta": "Según los recursos que posee el corregimiento",
+      "explicacion_es": "Se clasifican en rurales o urbanas, según los recursos del corregimiento."
+    },
+    {
+      "id": "ae5",
+      "subtema": "clasificacion",
+      "tipo": "unir",
+      "pregunta_en": "Une cada tipo de corregimiento con sus actividades.",
+      "instruccion_es": "Une cada corregimiento con sus actividades.",
+      "pares": [
+        { "izquierda": "Corregimientos rurales", "derecha": "Actividades agrícolas, cría de aves, pesqueras y ganaderas" },
+        { "izquierda": "Corregimientos urbanos", "derecha": "Actividades comerciales, de servicio e industriales" }
+      ],
+      "explicacion_es": "Rural = campo. Urbano = ciudad."
+    },
+    {
+      "id": "ae6",
+      "subtema": "clasificacion",
+      "tipo": "completar",
+      "pregunta_en": "En los corregimientos urbanos se realizan actividades comerciales, de servicio e ______.",
+      "instruccion_es": "Escribe la palabra que falta.",
+      "respuesta": "industriales",
+      "aceptadas": ["industrial"],
+      "explicacion_es": "Comerciales, de servicio e industriales: actividades urbanas.",
+      "pista_es": "Empieza con i… (de fábrica)"
+    },
+    {
+      "id": "ae7",
+      "subtema": "clasificacion",
+      "tipo": "verdadero_falso",
+      "pregunta_en": "En los corregimientos rurales se realizan actividades agrícolas y ganaderas.",
+      "instruccion_es": "¿Es verdadero o falso?",
+      "correcta": true,
+      "explicacion_es": "Verdadero: también hay cría de aves de corral y pesca."
+    },
+    {
+      "id": "ae8",
+      "subtema": "agricultura",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿Qué es la agricultura?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": [
+        "La actividad de sembrar en la tierra para luego cosechar el producto",
+        "La actividad de vender ropa",
+        "La actividad de construir edificios",
+        "La actividad de pescar en el mar"
+      ],
+      "correcta": "La actividad de sembrar en la tierra para luego cosechar el producto",
+      "explicacion_es": "Agricultura = sembrar y cosechar."
+    },
+    {
+      "id": "ae9",
+      "subtema": "agricultura",
+      "tipo": "completar",
+      "pregunta_en": "Las personas que se dedican a realizar actividades agrícolas se llaman ______.",
+      "instruccion_es": "Escribe la palabra que falta.",
+      "respuesta": "agricultores",
+      "aceptadas": ["agricultor"],
+      "explicacion_es": "Agricultor = persona que siembra la tierra.",
+      "pista_es": "Empieza con a… (siembra la tierra)"
+    },
+    {
+      "id": "ae10",
+      "subtema": "agricultura",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿Cuál de estos es un producto que se siembra en la agricultura?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": ["El maíz", "El cuero", "El trueque", "La Zootecnia"],
+      "correcta": "El maíz",
+      "explicacion_es": "Se siembra maíz, arroz y frijoles, entre otros."
+    },
+    {
+      "id": "ae11",
+      "subtema": "agricultura",
+      "tipo": "verdadero_falso",
+      "pregunta_en": "Muchos corregimientos rurales de Panamá siembran productos para su propio consumo y también para vender en los mercados.",
+      "instruccion_es": "¿Es verdadero o falso?",
+      "correcta": true,
+      "explicacion_es": "Verdadero: comen parte y venden parte en el mercado."
+    },
+    {
+      "id": "ae12",
+      "subtema": "ganaderia",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿Qué es la ganadería?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": [
+        "Criar y domesticar animales como vacas, cabras y caballos",
+        "Sembrar maíz y arroz",
+        "Comprar y vender productos",
+        "Transformar materia prima en productos"
+      ],
+      "correcta": "Criar y domesticar animales como vacas, cabras y caballos",
+      "explicacion_es": "Ganadería = criar y domesticar animales."
+    },
+    {
+      "id": "ae13",
+      "subtema": "ganaderia",
+      "tipo": "completar",
+      "pregunta_en": "De la ganadería se obtienen productos como la carne, la leche y el ______.",
+      "instruccion_es": "Escribe la palabra que falta.",
+      "respuesta": "cuero",
+      "aceptadas": [],
+      "explicacion_es": "Carne, leche y cuero son productos de la ganadería.",
+      "pista_es": "Se usa para hacer zapatos o cinturones"
+    },
+    {
+      "id": "ae14",
+      "subtema": "ganaderia",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿Cómo se llama la ciencia que estudia la actividad ganadera?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": ["Zootecnia", "Agricultura", "Industria", "Geografía"],
+      "correcta": "Zootecnia",
+      "explicacion_es": "Zootecnia es la ciencia que estudia la cría de ganado."
+    },
+    {
+      "id": "ae15",
+      "subtema": "ganaderia",
+      "tipo": "completar",
+      "pregunta_en": "Las personas que se dedican a criar ganado se llaman ganaderos o ______.",
+      "instruccion_es": "Escribe la palabra que falta.",
+      "respuesta": "zootecnistas",
+      "aceptadas": ["zootecnista"],
+      "explicacion_es": "Ganadero o zootecnista: la persona que cría ganado.",
+      "pista_es": "Empieza con z…"
+    },
+    {
+      "id": "ae16",
+      "subtema": "ganaderia",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿Cuál de estas es una región ganadera importante de Panamá?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": ["Chiriquí", "Kuna Yala", "Darién", "Panamá Centro"],
+      "correcta": "Chiriquí",
+      "explicacion_es": "Chiriquí, Coclé, Veraguas, Colón, Herrera y Los Santos son regiones ganaderas."
+    },
+    {
+      "id": "ae17",
+      "subtema": "ganaderia",
+      "tipo": "completar",
+      "pregunta_en": "En Panamá existe la Asociación Nacional de Ganaderos, conocida por sus siglas ______.",
+      "instruccion_es": "Escribe la palabra que falta.",
+      "respuesta": "ANAGAN",
+      "aceptadas": ["anagan"],
+      "explicacion_es": "ANAGAN defiende los derechos de los ganaderos.",
+      "pista_es": "5 letras, empieza con A"
+    },
+    {
+      "id": "ae18",
+      "subtema": "ganaderia",
+      "tipo": "verdadero_falso",
+      "pregunta_en": "ANAGAN es un gremio sin fines de lucro que defiende los derechos de los ganaderos.",
+      "instruccion_es": "¿Es verdadero o falso?",
+      "correcta": true,
+      "explicacion_es": "Verdadero: es un gremio sin fines de lucro."
+    },
+    {
+      "id": "ae19",
+      "subtema": "comercio",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿En qué consiste la actividad comercial?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": [
+        "En la compra y venta de productos y servicios",
+        "En sembrar la tierra",
+        "En criar animales",
+        "En construir fábricas"
+      ],
+      "correcta": "En la compra y venta de productos y servicios",
+      "explicacion_es": "El comercio es comprar y vender."
+    },
+    {
+      "id": "ae20",
+      "subtema": "comercio",
+      "tipo": "completar",
+      "pregunta_en": "La persona que se dedica a la actividad comercial se llama ______.",
+      "instruccion_es": "Escribe la palabra que falta.",
+      "respuesta": "comerciante",
+      "aceptadas": [],
+      "explicacion_es": "Comerciante = persona que compra y vende.",
+      "pista_es": "Empieza con com…"
+    },
+    {
+      "id": "ae21",
+      "subtema": "comercio",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿Cómo se llamaba el intercambio de productos entre las primeras sociedades, como los egipcios?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": ["Trueque", "Zootecnia", "Industria", "Cosecha"],
+      "correcta": "Trueque",
+      "explicacion_es": "Trueque = cambiar una cosa por otra, sin dinero."
+    },
+    {
+      "id": "ae22",
+      "subtema": "comercio",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿Por qué Panamá ha sido considerada centro del comercio mundial?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": [
+        "Por su posición geográfica, Panamá ha sido considerada centro del comercio mundial, sobre todo desde que se construyó el Canal de Panamá",
+        "Porque tiene muchas montañas",
+        "Porque no tiene mar",
+        "Porque está lejos de todo"
+      ],
+      "correcta": "Por su posición geográfica, Panamá ha sido considerada centro del comercio mundial, sobre todo desde que se construyó el Canal de Panamá",
+      "explicacion_es": "La posición geográfica y el Canal hicieron de Panamá un centro de comercio."
+    },
+    {
+      "id": "ae23",
+      "subtema": "comercio",
+      "tipo": "completar",
+      "pregunta_en": "En la provincia de Colón se estableció la Zona Libre de ______.",
+      "instruccion_es": "Escribe la palabra que falta.",
+      "respuesta": "Colón",
+      "aceptadas": ["colon"],
+      "explicacion_es": "La Zona Libre de Colón comercia con muchos países.",
+      "pista_es": "Es el nombre de la provincia"
+    },
+    {
+      "id": "ae24",
+      "subtema": "comercio",
+      "tipo": "verdadero_falso",
+      "pregunta_en": "Las abarroterías, los supermercados y las ferreterías son ejemplos de actividades comerciales.",
+      "instruccion_es": "¿Es verdadero o falso?",
+      "correcta": true,
+      "explicacion_es": "Verdadero: son lugares donde se compra y se vende."
+    },
+    {
+      "id": "ae25",
+      "subtema": "industria",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿Qué es la industria?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": [
+        "El proceso por medio del cual se transforma la materia prima en diferentes productos",
+        "El proceso de sembrar semillas",
+        "El proceso de criar animales",
+        "El proceso de pescar en el mar"
+      ],
+      "correcta": "El proceso por medio del cual se transforma la materia prima en diferentes productos",
+      "explicacion_es": "La industria transforma la materia prima en productos."
+    },
+    {
+      "id": "ae26",
+      "subtema": "industria",
+      "tipo": "completar",
+      "pregunta_en": "Las personas que se dedican a la actividad industrial se llaman ______.",
+      "instruccion_es": "Escribe la palabra que falta.",
+      "respuesta": "industriales",
+      "aceptadas": ["industrial"],
+      "explicacion_es": "Industrial = trabaja transformando materia prima.",
+      "pista_es": "Empieza con i…"
+    },
+    {
+      "id": "ae27",
+      "subtema": "industria",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿Cuál de estas es una industria que existe en Panamá?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": ["La industria textil", "La industria del trueque", "La industria de la Zootecnia", "La industria de la veda"],
+      "correcta": "La industria textil",
+      "explicacion_es": "En Panamá existen la industria alimenticia, la textil y la de la construcción."
+    },
+    {
+      "id": "ae28",
+      "subtema": "industria",
+      "tipo": "completar",
+      "pregunta_en": "En Panamá existe el Sindicato de Industriales de Panamá, conocido por sus siglas ______.",
+      "instruccion_es": "Escribe la palabra que falta.",
+      "respuesta": "SIP",
+      "aceptadas": ["sip"],
+      "explicacion_es": "El SIP representa y defiende los intereses de la industria nacional.",
+      "pista_es": "3 letras"
+    },
+    {
+      "id": "ae29",
+      "subtema": "pesca",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿Qué ventaja tiene Panamá para la pesca, por su posición geográfica?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": [
+        "Tiene costas en el océano Pacífico y en el mar Caribe",
+        "No tiene mar",
+        "Solo tiene ríos pequeños",
+        "Está muy lejos del mar"
+      ],
+      "correcta": "Tiene costas en el océano Pacífico y en el mar Caribe",
+      "explicacion_es": "Por eso puede exportar camarones y langostas."
+    },
+    {
+      "id": "ae30",
+      "subtema": "pesca",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿Cómo se llama la pesca que se hace en áreas costeras, lagos y ríos, para el consumo de la población?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": ["Pesca artesanal", "Pesca industrial", "Pesca comercial", "Pesca de exportación"],
+      "correcta": "Pesca artesanal",
+      "explicacion_es": "La pesca artesanal es para comer en casa, no para vender."
+    },
+    {
+      "id": "ae31",
+      "subtema": "pesca",
+      "tipo": "verdadero_falso",
+      "pregunta_en": "Algunas comunidades realizan la pesca con fines comerciales e industriales, utilizando tecnología avanzada.",
+      "instruccion_es": "¿Es verdadero o falso?",
+      "correcta": true,
+      "explicacion_es": "Verdadero: usan técnicas e instrumentos de tecnología avanzada."
+    },
+    {
+      "id": "ae32",
+      "subtema": "glosario",
+      "tipo": "unir",
+      "pregunta_en": "Une cada palabra con su significado.",
+      "instruccion_es": "Une cada palabra con su significado.",
+      "pares": [
+        { "izquierda": "Materia prima", "derecha": "Sustancia que se transforma para crear un producto" },
+        { "izquierda": "Trueque", "derecha": "Cambiar una cosa por otra" },
+        { "izquierda": "Estiércol", "derecha": "Excremento de un animal usado como abono" },
+        { "izquierda": "Huerto escolar", "derecha": "Espacio de la escuela donde se producen alimentos" }
+      ],
+      "explicacion_es": "Materia prima, trueque, estiércol y huerto escolar: vocabulario de esta semana."
+    },
+    {
+      "id": "ae33",
+      "subtema": "glosario",
+      "tipo": "completar",
+      "pregunta_en": "El ______ es el excremento de cualquier animal que se usa como abono orgánico.",
+      "instruccion_es": "Escribe la palabra que falta.",
+      "respuesta": "estiércol",
+      "aceptadas": ["estiercol"],
+      "explicacion_es": "El estiércol sirve de abono para la tierra.",
+      "pista_es": "Empieza con e…"
+    },
+    {
+      "id": "ae34",
+      "subtema": "concepto",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "La maestra pregunta: ¿Qué es una actividad económica y para qué sirve? ¿Cuál es la respuesta MÁS COMPLETA?",
+      "instruccion_es": "Lee las 4 respuestas y elige la MÁS completa (con 3 oraciones).",
+      "opciones": [
+        "Es el trabajo.",
+        "Sirve para ganar dinero.",
+        "Una actividad económica es el trabajo que realiza una persona en su profesión. Sirve para obtener bienes y servicios. Por ejemplo, ayuda a cubrir la alimentación y la vivienda.",
+        "Es algo del libro."
+      ],
+      "correcta": "Una actividad económica es el trabajo que realiza una persona en su profesión. Sirve para obtener bienes y servicios. Por ejemplo, ayuda a cubrir la alimentación y la vivienda.",
+      "explicacion_es": "La respuesta completa responde, explica y da un ejemplo (3 oraciones)."
+    },
+    {
+      "id": "ae35",
+      "subtema": "clasificacion",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "La maestra pregunta: ¿Cómo se clasifican las actividades económicas de un corregimiento? ¿Cuál es la respuesta MÁS COMPLETA?",
+      "instruccion_es": "Lee las 4 respuestas y elige la MÁS completa (con 3 oraciones).",
+      "opciones": [
+        "En rural y urbano.",
+        "Según los recursos que posee el corregimiento, se clasifican en rurales y urbanas. Las rurales son agrícolas, ganaderas y pesqueras. Las urbanas son comerciales, de servicio e industriales.",
+        "No sé.",
+        "En buenas y malas."
+      ],
+      "correcta": "Según los recursos que posee el corregimiento, se clasifican en rurales y urbanas. Las rurales son agrícolas, ganaderas y pesqueras. Las urbanas son comerciales, de servicio e industriales.",
+      "explicacion_es": "La respuesta completa nombra la clasificación y da ejemplos de cada tipo."
+    }
+  ],
+  "vocabulario": [
+    { "en": "actividad económica", "es": "trabajo para obtener bienes o servicios", "aceptadas": ["trabajo para obtener bienes", "trabajo"] },
+    { "en": "agricultor", "es": "persona que siembra la tierra", "aceptadas": ["siembra la tierra"] },
+    { "en": "ganadero", "es": "persona que cría ganado", "aceptadas": ["zootecnista", "cría ganado"] },
+    { "en": "Zootecnia", "es": "ciencia que estudia la ganadería", "aceptadas": ["ciencia de la ganaderia"] },
+    { "en": "comerciante", "es": "persona que compra y vende", "aceptadas": ["compra y vende"] },
+    { "en": "trueque", "es": "cambiar una cosa por otra", "aceptadas": ["intercambio"] },
+    { "en": "industrial", "es": "persona que transforma materia prima", "aceptadas": [] },
+    { "en": "materia prima", "es": "sustancia que se transforma en un producto", "aceptadas": [] },
+    { "en": "estiércol", "es": "excremento usado como abono", "aceptadas": ["abono"] },
+    { "en": "huerto escolar", "es": "espacio para producir alimentos en la escuela", "aceptadas": [] },
+    { "en": "ANAGAN", "es": "asociación de ganaderos de Panamá", "aceptadas": ["asociacion nacional de ganaderos"] },
+    { "en": "SIP", "es": "sindicato de industriales de Panamá", "aceptadas": ["sindicato de industriales"] },
+    { "en": "pesca artesanal", "es": "pesca para consumo propio", "aceptadas": [] },
+    { "en": "Zona Libre de Colón", "es": "lugar de comercio internacional en Panamá", "aceptadas": [] }
+  ]
+}
