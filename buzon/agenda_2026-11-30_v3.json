@@ -103,6 +103,183 @@
       "detalle": "Repaso adicional para el examen de Matemáticas del 30/11: Multiplying and Dividing with tens / Determining Unknowns in Equations."
     },
     {
+      "id": "t-conv-examen",
+      "titulo": "📝 Reading and Conversation: Final Exam (Thunder Rose y Luz Sees the Light)",
+      "fecha": "2026-12-01",
+      "entrega": "2026-12-01",
+      "materia": "Reading and Conversation",
+      "evaluacion": "formativa",
+      "tema": "thunder-rose",
+      "en_casa": [
+        "Última repasadita antes de entrar: 10 minutos en 'Mis temas' → 'thunder-rose' y 'rc-luz-sees-the-light'.",
+        "Llevar textbook, laptop, book #2 y útiles escolares."
+      ],
+      "detalle": "Study for the exam the stories of THUNDER ROSE AND LUZ SEE THE LIGHT from volume 2, including literary analysis, titles, authors, word bank, characters, message, important events. Beg: reviews exam instructions and clears up general questions before starting. Mid: works individually to complete the Conversation Final Exam. End: submits the completed exam to the teacher."
+    },
+    {
+      "id": "t-ef-natacion",
+      "titulo": "🏊 Educación Física: Natación – estilo Dorso",
+      "fecha": "2026-12-01",
+      "entrega": "2026-12-01",
+      "materia": "Educación Física",
+      "evaluacion": "formativa",
+      "tema": "ef-voleibol-dorso",
+      "en_casa": [
+        "📚 Si quieres repasar antes de la práctica: 15 minutos en 'Mis temas' → 'ef-voleibol-dorso' (ya trae preguntas de la técnica de espalda).",
+        "Traer implementos de natación: vestido de baño, gorro de piscina y toalla. Cumplir con el uniforme (si no tiene vestido de baño del colegio, puede usar uno rojo o negro)."
+      ],
+      "detalle": "Nado de espalda con autonomía - Integración técnica. Inicio: repasa patada y brazada mediante ejercicios separados. Intermedio: realiza recorridos progresivos integrando la técnica completa. Término: flota suavemente y recupera la respiración."
+    },
+    {
+      "id": "t-cs-estudio-1",
+      "titulo": "📚 Estudiar para la evaluación de cierre: Ciencias Sociales",
+      "fecha": "2026-12-01",
+      "entrega": "2026-12-01",
+      "materia": "Ciencias Sociales",
+      "evaluacion": "formativa",
+      "tema": "soc-convivencia",
+      "en_casa": [
+        "15 minutos en 'Mis temas' → 'soc-convivencia'. La evaluación de cierre del trimestre es el miércoles 3/12."
+      ],
+      "detalle": "Repaso para la evaluación de cierre de Ciencias Sociales (3/12), que cubre todo el trimestre."
+    },
+    {
+      "id": "t-sci-repaso-2",
+      "titulo": "🌱 Science: repaso del ciclo de la planta",
+      "fecha": "2026-12-01",
+      "entrega": "2026-12-01",
+      "materia": "Science",
+      "evaluacion": "formativa",
+      "tema": "sci-plant-life-cycle",
+      "en_casa": [
+        "📚 Por la tarde: 15 minutos en 'Mis temas' → 'sci-plant-life-cycle'."
+      ],
+      "detalle": "Repaso ligero, siguiendo el plan de estudio de los exámenes finales."
+    },
+    {
+      "id": "t-sci-adaptaciones-nuevo",
+      "titulo": "🦋 Science: Adaptations and Survival (tema nuevo)",
+      "fecha": "2026-12-01",
+      "entrega": "2026-12-01",
+      "materia": "Science",
+      "evaluacion": "formativa",
+      "tema": "sci-adaptations-survival",
+      "en_casa": [
+        "🆕 ¡Ya está listo! 15 minutos en 'Mis temas' → 'Adaptations and Survival' (la polilla y el ratón con el escorpión, páginas 109 y 113)."
+      ],
+      "detalle": "Tema armado hoy con las fotos que mandó mamá de las páginas 109 y 113, para el examen final de Science de mañana (2/12), que cubre Topic 4 (Life Cycles and Traits) y Topic 5 (Adaptations and Survival)."
+    },
+    {
+      "id": "t-folklore",
+      "titulo": "💃 Folklore: revisión de pendientes",
+      "fecha": "2026-12-02",
+      "entrega": "2026-12-02",
+      "materia": "Folklore",
+      "evaluacion": "",
+      "en_casa": [
+        "Traer el cuaderno para que la maestra lo revise."
+      ],
+      "detalle": "Actualización de notas / revisión de pendientes: se estarán revisando las asignaciones y cerrando el trimestre."
+    },
+    {
+      "id": "t-cs-estudio-2",
+      "titulo": "🔁 Repasar mis errores: Ciencias Sociales (mañana es la evaluación de cierre)",
+      "fecha": "2026-12-02",
+      "entrega": "2026-12-02",
+      "materia": "Ciencias Sociales",
+      "evaluacion": "formativa",
+      "tema": "soc-simbolos-patrios",
+      "en_casa": [
+        "15 minutos en 'Mis temas' → 'soc-simbolos-patrios'. Si hay tiempo, un repaso rápido de 'soc-paisajes-recursos', 'soc-comunicacion-transporte' y 'soc-panama-la-vieja' (todos entran en la evaluación de cierre del jueves)."
+      ],
+      "detalle": "Último repaso antes de la evaluación de cierre de Ciencias Sociales (3/12)."
+    },
+    {
+      "id": "t-sci-examen-final",
+      "titulo": "📝 Science: Examen final (Life Cycles/Traits + Adaptations)",
+      "fecha": "2026-12-02",
+      "entrega": "2026-12-02",
+      "materia": "Science",
+      "evaluacion": "sumativa",
+      "tema": "sci-life-cycle-traits",
+      "en_casa": [
+        "🔁 Antes de entrar a clase: 10 minutos en 'Mis temas' → 'Life Cycles and Traits' y 10 minutos más en 'Adaptations and Survival'. Repasar solo errores, nada nuevo.",
+        "Llevar lápiz, borrador, sacapuntas y libro de Science."
+      ],
+      "detalle": "Examen final de Science, según el sílabo de la maestra: Topic 4 (Life Cycles and Traits) y Topic 5 (Adaptations and Survival)."
+    },
+    {
+      "id": "t-esp-literatura",
+      "titulo": "📖 Español: Literatura \"¿Chocolate con leche?\" (págs. 124-135)",
+      "fecha": "2026-12-02",
+      "entrega": "2026-12-03",
+      "materia": "Español",
+      "evaluacion": "sumativa",
+      "en_casa": [
+        "Repasar en casa lo leído en clase de '¿Chocolate con leche?'. No hace falta foto: las actividades se completan en el libro, en el aula."
+      ],
+      "detalle": "Inicio: participa de una lluvia de ideas sobre la lectura. Desarrollo: desarrolla las actividades del libro de texto página 124 a la 135. Cierre: revisa y entrega las actividades realizadas, para su evaluación sumativa. Observaciones: traer libro de texto y cuaderno."
+    },
+    {
+      "id": "t-esp-caligrafia-2",
+      "titulo": "✍️ Español: Caligrafía (continuación, sumativa #9)",
+      "fecha": "2026-12-02",
+      "entrega": "2026-12-02",
+      "materia": "Español",
+      "evaluacion": "sumativa",
+      "en_casa": [],
+      "detalle": "Continuación del trabajo de caligrafía (páginas 73 a 111 del libro). Trabajo de clase; llevar el libro de caligrafía, lápiz y lápices de colores."
+    },
+    {
+      "id": "t-cs-examen",
+      "titulo": "📝 Ciencias Sociales: Evaluación de cierre",
+      "fecha": "2026-12-03",
+      "entrega": "2026-12-03",
+      "materia": "Ciencias Sociales",
+      "evaluacion": "sumativa",
+      "en_casa": [
+        "🔁 Antes de entrar a clase, repasar rapidito los errores de ayer. Llevar libro y cuaderno."
+      ],
+      "detalle": "Evaluación de cierre el 3 de diciembre. I: Escucha instrucciones. D: Desarrolla examen. C: Entrega examen. Aplica los contenidos abordados en el trimestre."
+    },
+    {
+      "id": "t-sci-repaso-3",
+      "titulo": "🧲 Science: repaso de imanes",
+      "fecha": "2026-12-03",
+      "entrega": "2026-12-03",
+      "materia": "Science",
+      "evaluacion": "formativa",
+      "tema": "sci-magnets-maze",
+      "en_casa": [
+        "📚 Por la tarde: 15 minutos en 'Mis temas' → 'sci-magnets-maze'."
+      ],
+      "detalle": "Reviews. Mismo repaso que el 30/11 y 4/12."
+    },
+    {
+      "id": "t-cv-review",
+      "titulo": "🇵🇦 Culture and Value: repaso de civismo y Mes de la Patria",
+      "fecha": "2026-12-04",
+      "entrega": "2026-12-04",
+      "materia": "Culture and Value",
+      "evaluacion": "formativa",
+      "charla": "cv-presidente",
+      "en_casa": [
+        "Repasar en casa: respeto y buenos modales, modales en la mesa, liderazgo y presidentes, Mes de la Patria.",
+        "Traer cartuchera, lápiz y cuaderno."
+      ],
+      "detalle": "Reviews Respect and Good Manners in Culture, Table Manners, Traditional Leadership and Presidents, Patriotic Month of Panama (different important days). Beginning: reviews general instructions and clarifies student doubts. Middle: completes review practice exercises and illustrates key concepts in the notebook. Closing: checks answers together and resolves final doubts."
+    },
+    {
+      "id": "t-sci-repaso-4",
+      "titulo": "🔬 Science: repaso del examen (feedback, última vez)",
+      "fecha": "2026-12-04",
+      "entrega": "2026-12-04",
+      "materia": "Science",
+      "evaluacion": "formativa",
+      "en_casa": [],
+      "detalle": "Reviews. Beg: Reviews the exams questions and collects the feedbacks. Mid: Asks the questions of question paper to know how they did well in the exams. End: Continues to work on the student book. Observations: bring the pencil, eraser, sharpener, student book."
+    },
+    {
       "id": "t-ws-raices-sufijos",
       "titulo": "🔤 Word Study: Greek Roots (auto, bio, photo, graph) + Suffixes -en, -ic",
       "fecha": "2026-12-01",
@@ -282,156 +459,6 @@
           }
         ]
       }
-    },
-    {
-      "id": "t-conv-examen",
-      "titulo": "📝 Reading and Conversation: Final Exam (Thunder Rose y Luz Sees the Light)",
-      "fecha": "2026-12-01",
-      "entrega": "2026-12-01",
-      "materia": "Reading and Conversation",
-      "evaluacion": "formativa",
-      "tema": "thunder-rose",
-      "en_casa": [
-        "Última repasadita antes de entrar: 10 minutos en 'Mis temas' → 'thunder-rose' y 'rc-luz-sees-the-light'.",
-        "Llevar textbook, laptop, book #2 y útiles escolares."
-      ],
-      "detalle": "Study for the exam the stories of THUNDER ROSE AND LUZ SEE THE LIGHT from volume 2, including literary analysis, titles, authors, word bank, characters, message, important events. Beg: reviews exam instructions and clears up general questions before starting. Mid: works individually to complete the Conversation Final Exam. End: submits the completed exam to the teacher."
-    },
-    {
-      "id": "t-ef-natacion",
-      "titulo": "🏊 Educación Física: Natación – estilo Dorso",
-      "fecha": "2026-12-01",
-      "entrega": "2026-12-01",
-      "materia": "Educación Física",
-      "evaluacion": "formativa",
-      "tema": "ef-voleibol-dorso",
-      "en_casa": [
-        "📚 Si quieres repasar antes de la práctica: 15 minutos en 'Mis temas' → 'ef-voleibol-dorso' (ya trae preguntas de la técnica de espalda).",
-        "Traer implementos de natación: vestido de baño, gorro de piscina y toalla. Cumplir con el uniforme (si no tiene vestido de baño del colegio, puede usar uno rojo o negro)."
-      ],
-      "detalle": "Nado de espalda con autonomía - Integración técnica. Inicio: repasa patada y brazada mediante ejercicios separados. Intermedio: realiza recorridos progresivos integrando la técnica completa. Término: flota suavemente y recupera la respiración."
-    },
-    {
-      "id": "t-cs-estudio-1",
-      "titulo": "📚 Estudiar para la evaluación de cierre: Ciencias Sociales",
-      "fecha": "2026-12-01",
-      "entrega": "2026-12-01",
-      "materia": "Ciencias Sociales",
-      "evaluacion": "formativa",
-      "tema": "soc-convivencia",
-      "en_casa": [
-        "15 minutos en 'Mis temas' → 'soc-convivencia'. La evaluación de cierre del trimestre es el miércoles 3/12."
-      ],
-      "detalle": "Repaso para la evaluación de cierre de Ciencias Sociales (3/12), que cubre todo el trimestre."
-    },
-    {
-      "id": "t-sci-repaso-2",
-      "titulo": "🌱 Science: repaso del ciclo de la planta",
-      "fecha": "2026-12-01",
-      "entrega": "2026-12-01",
-      "materia": "Science",
-      "evaluacion": "formativa",
-      "tema": "sci-plant-life-cycle",
-      "en_casa": [
-        "📚 Por la tarde: 15 minutos en 'Mis temas' → 'sci-plant-life-cycle'."
-      ],
-      "detalle": "Repaso ligero, siguiendo el plan de estudio de los exámenes finales."
-    },
-    {
-      "id": "t-folklore",
-      "titulo": "💃 Folklore: revisión de pendientes",
-      "fecha": "2026-12-02",
-      "entrega": "2026-12-02",
-      "materia": "Folklore",
-      "evaluacion": "",
-      "en_casa": [
-        "Traer el cuaderno para que la maestra lo revise."
-      ],
-      "detalle": "Actualización de notas / revisión de pendientes: se estarán revisando las asignaciones y cerrando el trimestre."
-    },
-    {
-      "id": "t-cs-estudio-2",
-      "titulo": "🔁 Repasar mis errores: Ciencias Sociales (mañana es la evaluación de cierre)",
-      "fecha": "2026-12-02",
-      "entrega": "2026-12-02",
-      "materia": "Ciencias Sociales",
-      "evaluacion": "formativa",
-      "tema": "soc-simbolos-patrios",
-      "en_casa": [
-        "15 minutos en 'Mis temas' → 'soc-simbolos-patrios'. Si hay tiempo, un repaso rápido de 'soc-paisajes-recursos', 'soc-comunicacion-transporte' y 'soc-panama-la-vieja' (todos entran en la evaluación de cierre del jueves)."
-      ],
-      "detalle": "Último repaso antes de la evaluación de cierre de Ciencias Sociales (3/12)."
-    },
-    {
-      "id": "t-esp-literatura",
-      "titulo": "📖 Español: Literatura \"¿Chocolate con leche?\" (págs. 124-135)",
-      "fecha": "2026-12-02",
-      "entrega": "2026-12-03",
-      "materia": "Español",
-      "evaluacion": "sumativa",
-      "en_casa": [
-        "Repasar en casa lo leído en clase de '¿Chocolate con leche?'. No hace falta foto: las actividades se completan en el libro, en el aula."
-      ],
-      "detalle": "Inicio: participa de una lluvia de ideas sobre la lectura. Desarrollo: desarrolla las actividades del libro de texto página 124 a la 135. Cierre: revisa y entrega las actividades realizadas, para su evaluación sumativa. Observaciones: traer libro de texto y cuaderno."
-    },
-    {
-      "id": "t-esp-caligrafia-2",
-      "titulo": "✍️ Español: Caligrafía (continuación, sumativa #9)",
-      "fecha": "2026-12-02",
-      "entrega": "2026-12-02",
-      "materia": "Español",
-      "evaluacion": "sumativa",
-      "en_casa": [],
-      "detalle": "Continuación del trabajo de caligrafía (páginas 73 a 111 del libro). Trabajo de clase; llevar el libro de caligrafía, lápiz y lápices de colores."
-    },
-    {
-      "id": "t-cs-examen",
-      "titulo": "📝 Ciencias Sociales: Evaluación de cierre",
-      "fecha": "2026-12-03",
-      "entrega": "2026-12-03",
-      "materia": "Ciencias Sociales",
-      "evaluacion": "sumativa",
-      "en_casa": [
-        "🔁 Antes de entrar a clase, repasar rapidito los errores de ayer. Llevar libro y cuaderno."
-      ],
-      "detalle": "Evaluación de cierre el 3 de diciembre. I: Escucha instrucciones. D: Desarrolla examen. C: Entrega examen. Aplica los contenidos abordados en el trimestre."
-    },
-    {
-      "id": "t-sci-repaso-3",
-      "titulo": "🧲 Science: repaso de imanes",
-      "fecha": "2026-12-03",
-      "entrega": "2026-12-03",
-      "materia": "Science",
-      "evaluacion": "formativa",
-      "tema": "sci-magnets-maze",
-      "en_casa": [
-        "📚 Por la tarde: 15 minutos en 'Mis temas' → 'sci-magnets-maze'."
-      ],
-      "detalle": "Reviews. Mismo repaso que el 30/11 y 4/12."
-    },
-    {
-      "id": "t-cv-review",
-      "titulo": "🇵🇦 Culture and Value: repaso de civismo y Mes de la Patria",
-      "fecha": "2026-12-04",
-      "entrega": "2026-12-04",
-      "materia": "Culture and Value",
-      "evaluacion": "formativa",
-      "charla": "cv-presidente",
-      "en_casa": [
-        "Repasar en casa: respeto y buenos modales, modales en la mesa, liderazgo y presidentes, Mes de la Patria.",
-        "Traer cartuchera, lápiz y cuaderno."
-      ],
-      "detalle": "Reviews Respect and Good Manners in Culture, Table Manners, Traditional Leadership and Presidents, Patriotic Month of Panama (different important days). Beginning: reviews general instructions and clarifies student doubts. Middle: completes review practice exercises and illustrates key concepts in the notebook. Closing: checks answers together and resolves final doubts."
-    },
-    {
-      "id": "t-sci-repaso-4",
-      "titulo": "🔬 Science: repaso del examen (feedback, última vez)",
-      "fecha": "2026-12-04",
-      "entrega": "2026-12-04",
-      "materia": "Science",
-      "evaluacion": "formativa",
-      "en_casa": [],
-      "detalle": "Reviews. Beg: Reviews the exams questions and collects the feedbacks. Mid: Asks the questions of question paper to know how they did well in the exams. End: Continues to work on the student book. Observations: bring the pencil, eraser, sharpener, student book."
     }
   ],
   "materiales": [
@@ -464,7 +491,8 @@
     }
   ],
   "notas_para_mama": [
-    "✅ Reordené las tareas de hoy (1/12): primero las 4 atrasadas para copiar (Word Study x2, Escudo/símbolos patrios, Leadership and Presidents con el mapa), y después las demás de hoy (examen de Reading and Conversation, natación, estudio de Ciencias Sociales y repaso de Science).",
+    "🆕 1/12 (noche): con las fotos de las páginas 109 y 113 que mandaste, ya armé el tema 'sci-adaptations-survival' (Topic 5) y lo agregué como tarea de hoy. También agregué la tarea del examen de Science de mañana (2/12), con repaso de los dos temas (Life Cycles/Traits y Adaptations) antes de entrar a clase. Son solo esas dos páginas de actividad (la polilla y el ratón con el escorpión); si la maestra pidió más páginas del libro para el examen, mándamelas y lo amplío.",
+    "✅ Agregué 4 tareas de hoy (1/12) que estaban atrasadas, con todo listo para copiar: Word Study (raíces griegas + sufijos -en/-ic, y sufijos -or/-ist), Ciencias Sociales (Escudo de Panamá y símbolos patrios) y Culture and Value (Leadership and Presidents, con un mapa guía para el coloreado).",
     "🚨 EL EXAMEN DE MATEMÁTICAS ES EL LUNES 30/11: suma y resta de 3 cifras, multiplicar y dividir (encontrar el número que falta) y perímetro. Con las fotos que me mandaste de las páginas 377, 379, 386 y 387, ya dejé listo también 'math-incognitas'. Los tres temas (Perímetro, Suma y resta, Encontrar el número que falta) ya están en el buzón: dile a Claude Code que revise el buzón HOY para que Killian pueda practicarlos este fin de semana.",
     "📌 Sumativas/exámenes esta semana: lunes 30/11 Matemáticas y Caligrafía (sumativa #9, continúa el miércoles 2/12); martes 1/12 Reading and Conversation (Final Exam: Thunder Rose y Luz Sees the Light); miércoles 2/12 Español Literatura '¿Chocolate con leche?' (se entrega el 3/12); jueves 3/12 Ciencias Sociales (evaluación de cierre del trimestre).",
     "❓ Duda para la maestra: en mi plan anterior tenía anotado que Science tenía examen el miércoles 2/12, pero esta agenda solo muestra 'repaso' (revisión de un examen con feedback) los días 30/11, 3/12 y 4/12, y no aparece Computer en ningún día. ¿Ya hizo Killian el examen de Science? ¿Sabes si Computer tiene examen esta semana o en otra fecha? Así corrijo el calendario de exámenes finales.",
