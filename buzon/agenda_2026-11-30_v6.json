@@ -435,7 +435,7 @@
       ],
       "detalle": "Páginas sueltas del libro que Killian ya había empezado a responder (Topic 11 pág. 351, Topic 12 págs. 381-388, y Lección 16-1 'Multiplying by Tens' págs. 501-503): patrones de la tabla de sumar, ecuaciones de multiplicar/dividir con número escondido, y multiplicar por decenas. Van en orden de página para que Killian las copie sin confundirse.",
       "copiar": {
-        "instrucciones_mama": "⚠️ Ojo con la página 383, pregunta 5: en la foto no se leían claras las opciones C y D, así que no puse una respuesta segura ahí — dime o mándame una foto más clara de esa pregunta antes de que Killian la copie. Todo lo demás está revisado y lo puede copiar directo.",
+        "instrucciones_mama": "✅ Ya revisé la foto clara de la página 383: Killian había marcado la D, pero la que NO es verdadera es la C (la D sí es verdadera). Está bien que se haya confundido — las dos opciones se parecen mucho a primera vista. Cuando lo corrijas con él, explícale con cariño: en la D, 9×3+9×3 = 27+27 = 54, que es igual a 9×6=54 (por eso SÍ es verdadera); en la C, 2×6+4×6 = 12+24 = 36, que NO es igual a 4×6=24 (por eso ésa es la que no es verdadera). Todo lo demás ya está revisado y lo puede copiar directo.",
         "partes": [
           {
             "titulo": "Página 351 (Topic 11)",
@@ -451,7 +451,7 @@
           },
           {
             "titulo": "Página 383 (Topic 12)",
-            "texto": "5. A) 5×7=35 y 7×5=35 → es verdadera. B) 3×8=24 y 8×3=24 → es verdadera. (Las opciones C y D: avísale a mamá para confirmarlas antes de copiar — mándale una foto clarita de esa pregunta.)\n6. 9×4=36. (Ya lo tenías bien ✓) Historia: 'Hay 9 bolsas con 4 manzanas cada una. ¿Cuántas manzanas hay en total?' 9×4=36 manzanas."
+            "texto": "5. La respuesta es la C) 4×6=2×6+4×6, porque esa es la que NO es verdadera: 4×6=24, pero 2×6+4×6=12+24=36 (no da 24). Las otras tres sí son verdaderas: A) 5×7=35=7×5 ✓, B) 3×8=24=8×3 ✓, D) 9×6=54 y 9×3+9×3=27+27=54 ✓ (esta se parece mucho a la C, por eso es fácil confundirlas, ¡pero esta sí es verdadera!).\n6. 9×4=36. (Ya lo tenías bien ✓) Historia: 'Hay 9 bolsas con 4 manzanas cada una. ¿Cuántas manzanas hay en total?' 9×4=36 manzanas."
           },
           {
             "titulo": "Página 384 (Topic 12)",
@@ -524,6 +524,6 @@
     "✅ Ya tengo material listo para: Science (2/12), Ciencias Sociales (3/12), Educación Física (10/12) y Culture and Values (10/12).",
     "❓ Me falta material para: Computer (4/12), Mandarín (7/12), Francés (9/12), Composition (11/12), Folklore (3/12) y Artística completa (9/12, faltan págs. 37, 61, 65 y 67). Para Español (7/12) tengo caligrafía y 'Chocolate con leche', pero no sé si el examen es sobre eso; dime si puedes. Cuando tengas, mándame fotos y armo esa semana completa (7 al 11/12).",
     "📸 Lista de fotos pendiente (ver también buzon/fotos_pendientes_2026-11-30.md).",
-    "🆕 05/12: agregué las respuestas de las páginas de matemáticas sueltas que mandaste (Topic 11 p.351, Topic 12 p.381-388, y Lección 16-1 p.501-503), en orden de página. Solo falta confirmar la pregunta 5 de la página 383 (las opciones C y D no se leían claras en la foto)."
+    "🆕 05/12: agregué las respuestas de las páginas de matemáticas sueltas que mandaste (Topic 11 p.351, Topic 12 p.381-388, y Lección 16-1 p.501-503), en orden de página. Ya confirmé la pregunta 5 de la página 383 con tu foto clara: la respuesta correcta es la C (Killian había puesto D por error, muy entendible porque se parecen mucho)."
   ]
 }
