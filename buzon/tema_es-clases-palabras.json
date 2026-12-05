@@ -1,0 +1,113 @@
+{
+  "tipo": "tema",
+  "id": "es-clases-palabras",
+  "idioma": "es",
+  "materia": "Español",
+  "titulo": "Clases de palabras",
+  "titulo_es": "Clases de palabras",
+  "fecha_examen": "2026-12-07",
+  "preguntas_por_ronda": 12,
+  "subtemas": ["sustantivo", "adjetivo", "verbo", "adverbio", "pronombre", "articulo"],
+  "resumen": [
+    { "emoji": "🟦", "en": "PARTE 1: El sustantivo", "es": "PARTE 1: El sustantivo" },
+    { "emoji": "🏷️", "en": "El sustantivo es la palabra que nombra personas, animales, lugares o cosas. Ejemplos: niño, perro, escuela, pelota.", "es": "El sustantivo es la palabra que nombra personas, animales, lugares o cosas. Ejemplos: niño, perro, escuela, pelota." },
+    { "emoji": "👦", "en": "Sustantivo propio: nombra a alguien o algo en especial, con mayúscula. Ejemplo: Killian, Panamá.", "es": "Sustantivo propio: nombra a alguien o algo en especial, con mayúscula. Ejemplo: Killian, Panamá." },
+    { "emoji": "🐶", "en": "Sustantivo común: nombra cosas en general, sin mayúscula. Ejemplo: perro, ciudad.", "es": "Sustantivo común: nombra cosas en general, sin mayúscula. Ejemplo: perro, ciudad." },
+    { "emoji": "🟩", "en": "PARTE 2: El adjetivo", "es": "PARTE 2: El adjetivo" },
+    { "emoji": "🎨", "en": "El adjetivo describe cómo es el sustantivo: su tamaño, color o forma de ser. Ejemplos: grande, azul, feliz.", "es": "El adjetivo describe cómo es el sustantivo: su tamaño, color o forma de ser. Ejemplos: grande, azul, feliz." },
+    { "emoji": "🐘", "en": "Un elefante GRANDE: «grande» es el adjetivo porque dice cómo es el elefante.", "es": "Un elefante GRANDE: «grande» es el adjetivo porque dice cómo es el elefante." },
+    { "emoji": "🟨", "en": "PARTE 3: El verbo", "es": "PARTE 3: El verbo" },
+    { "emoji": "🏃", "en": "El verbo es la palabra de acción: dice lo que alguien hace, o un estado. Ejemplos: correr, comer, dormir, ser, estar.", "es": "El verbo es la palabra de acción: dice lo que alguien hace, o un estado. Ejemplos: correr, comer, dormir, ser, estar." },
+    { "emoji": "⚽", "en": "Killian JUEGA fútbol: «juega» es el verbo porque dice lo que hace Killian.", "es": "Killian JUEGA fútbol: «juega» es el verbo porque dice lo que hace Killian." },
+    { "emoji": "🟧", "en": "PARTE 4: El adverbio, el pronombre y el artículo", "es": "PARTE 4: El adverbio, el pronombre y el artículo" },
+    { "emoji": "⏰", "en": "El adverbio dice cómo, cuándo, dónde o cuánto pasa algo. Ejemplos: rápido, hoy, aquí, mucho.", "es": "El adverbio dice cómo, cuándo, dónde o cuánto pasa algo. Ejemplos: rápido, hoy, aquí, mucho." },
+    { "emoji": "👉", "en": "El pronombre reemplaza al sustantivo para no repetirlo. Ejemplos: yo, tú, él, ella, nosotros, ellos.", "es": "El pronombre reemplaza al sustantivo para no repetirlo. Ejemplos: yo, tú, él, ella, nosotros, ellos." },
+    { "emoji": "📎", "en": "El artículo va antes del sustantivo y dice si es uno (un, una) o conocido (el, la, los, las).", "es": "El artículo va antes del sustantivo y dice si es uno (un, una) o conocido (el, la, los, las)." },
+    { "emoji": "✅", "en": "Truco para no confundirte: sustantivo = QUÉ es (cosa); adjetivo = CÓMO es; verbo = QUÉ hace.", "es": "Truco para no confundirte: sustantivo = QUÉ es (cosa); adjetivo = CÓMO es; verbo = QUÉ hace." }
+  ],
+  "lecciones": [
+    {
+      "subtema": "sustantivo",
+      "emoji": "🏷️",
+      "titulo": "¿Es sustantivo?",
+      "pasos": [
+        "Pregúntate: ¿nombra una persona, animal, lugar o cosa?",
+        "Si puedes poner «el» o «la» antes, casi siempre es sustantivo (el perro, la escuela).",
+        "Con mayúscula = propio (Killian). Sin mayúscula = común (niño)."
+      ]
+    },
+    {
+      "subtema": "adjetivo",
+      "emoji": "🎨",
+      "titulo": "¿Es adjetivo?",
+      "pasos": [
+        "Pregúntate: ¿dice CÓMO es el sustantivo?",
+        "Prueba la frase «el sustantivo es ______»: si suena bien, es adjetivo. Ejemplo: «el perro es grande». ✅"
+      ]
+    },
+    {
+      "subtema": "verbo",
+      "emoji": "🏃",
+      "titulo": "¿Es verbo?",
+      "pasos": [
+        "Pregúntate: ¿dice lo que alguien HACE?",
+        "Prueba cambiarlo a «yo ______»: si suena como una acción, es verbo. Ejemplo: «yo corro». ✅"
+      ]
+    },
+    {
+      "emoji": "✅",
+      "titulo": "Nunca en blanco",
+      "pasos": [
+        "Lee la oración completa primero, dos veces.",
+        "Busca la palabra marcada y pregúntate: ¿qué es, cómo es o qué hace?",
+        "Si no sabes, escribe tu mejor idea: ¡siempre se puede intentar!"
+      ]
+    }
+  ],
+  "preguntas": [
+    { "id": "cp1", "subtema": "sustantivo", "tipo": "opcion_multiple", "pregunta_en": "¿Cuál palabra es un sustantivo?", "opciones": ["escuela", "corre", "feliz", "rápido"], "correcta": "escuela", "explicacion_es": "Escuela nombra un lugar: es un sustantivo 🏷️.", "instruccion_es": "Lee la pregunta y elige la respuesta correcta." },
+    { "id": "cp2", "subtema": "sustantivo", "tipo": "opcion_multiple", "pregunta_en": "En la oración «El perro juega en el parque», ¿cuáles son los sustantivos?", "opciones": ["perro y parque", "juega y en", "el y el", "rápido y feliz"], "correcta": "perro y parque", "explicacion_es": "Perro (animal) y parque (lugar) son los sustantivos 🏷️.", "instruccion_es": "Lee la pregunta y elige la respuesta correcta." },
+    { "id": "cp3", "subtema": "sustantivo", "tipo": "completar", "pregunta_en": "Un sustantivo propio se escribe con ______.", "respuesta": "mayúscula", "aceptadas": ["mayuscula", "letra mayúscula"], "explicacion_es": "Killian, Panamá: siempre con MAYÚSCULA.", "instruccion_es": "Escribe la palabra que falta." },
+    { "id": "cp4", "subtema": "sustantivo", "tipo": "verdadero_falso", "pregunta_en": "«Killian» es un sustantivo propio.", "correcta": true, "explicacion_es": "¡Verdadero! Nombra a una persona en especial, con mayúscula.", "instruccion_es": "¿Es verdadero o falso?" },
+    { "id": "cp5", "subtema": "sustantivo", "tipo": "verdadero_falso", "pregunta_en": "«Corre» es un sustantivo.", "correcta": false, "explicacion_es": "Falso: «corre» dice una acción, es un verbo.", "instruccion_es": "¿Es verdadero o falso?" },
+    { "id": "cp6", "subtema": "adjetivo", "tipo": "opcion_multiple", "pregunta_en": "¿Cuál palabra es un adjetivo?", "opciones": ["grande", "escuela", "comer", "ellos"], "correcta": "grande", "explicacion_es": "Grande dice CÓMO es algo: es un adjetivo 🎨.", "instruccion_es": "Lee la pregunta y elige la respuesta correcta." },
+    { "id": "cp7", "subtema": "adjetivo", "tipo": "opcion_multiple", "pregunta_en": "En «la pelota azul», ¿cuál es el adjetivo?", "opciones": ["azul", "pelota", "la"], "correcta": "azul", "explicacion_es": "Azul dice de qué color es la pelota: adjetivo 🎨.", "instruccion_es": "Lee la pregunta y elige la respuesta correcta." },
+    { "id": "cp8", "subtema": "adjetivo", "tipo": "completar", "pregunta_en": "El adjetivo describe ______ es el sustantivo.", "respuesta": "cómo", "aceptadas": ["como"], "explicacion_es": "El adjetivo dice CÓMO es: grande, azul, feliz.", "instruccion_es": "Escribe la palabra que falta." },
+    { "id": "cp9", "subtema": "adjetivo", "tipo": "verdadero_falso", "pregunta_en": "«Feliz» puede ser un adjetivo.", "correcta": true, "explicacion_es": "¡Verdadero! «El niño feliz» describe cómo está el niño.", "instruccion_es": "¿Es verdadero o falso?" },
+    { "id": "cp10", "subtema": "verbo", "tipo": "opcion_multiple", "pregunta_en": "¿Cuál palabra es un verbo?", "opciones": ["comer", "mesa", "azul", "ellos"], "correcta": "comer", "explicacion_es": "Comer es una acción: es un verbo 🏃.", "instruccion_es": "Lee la pregunta y elige la respuesta correcta." },
+    { "id": "cp11", "subtema": "verbo", "tipo": "opcion_multiple", "pregunta_en": "En «Killian estudia inglés», ¿cuál es el verbo?", "opciones": ["estudia", "Killian", "inglés"], "correcta": "estudia", "explicacion_es": "Estudia dice lo que HACE Killian: verbo 🏃.", "instruccion_es": "Lee la pregunta y elige la respuesta correcta." },
+    { "id": "cp12", "subtema": "verbo", "tipo": "completar", "pregunta_en": "El verbo dice lo que alguien ______.", "respuesta": "hace", "aceptadas": ["hace"], "explicacion_es": "El verbo es la palabra de ACCIÓN.", "instruccion_es": "Escribe la palabra que falta." },
+    { "id": "cp13", "subtema": "verbo", "tipo": "verdadero_falso", "pregunta_en": "«Dormir» es un verbo.", "correcta": true, "explicacion_es": "¡Verdadero! Dormir es una acción (o un estado).", "instruccion_es": "¿Es verdadero o falso?" },
+    { "id": "cp14", "subtema": "verbo", "tipo": "verdadero_falso", "pregunta_en": "«Azul» es un verbo.", "correcta": false, "explicacion_es": "Falso: azul dice cómo es algo, es un adjetivo.", "instruccion_es": "¿Es verdadero o falso?" },
+    { "id": "cp15", "subtema": "adverbio", "tipo": "opcion_multiple", "pregunta_en": "¿Cuál palabra es un adverbio?", "opciones": ["rápido", "perro", "feliz", "nosotros"], "correcta": "rápido", "explicacion_es": "Rápido dice CÓMO se hace algo: adverbio ⏰.", "instruccion_es": "Lee la pregunta y elige la respuesta correcta." },
+    { "id": "cp16", "subtema": "adverbio", "tipo": "opcion_multiple", "pregunta_en": "En «Killian estudia hoy», ¿cuál es el adverbio?", "opciones": ["hoy", "Killian", "estudia"], "correcta": "hoy", "explicacion_es": "Hoy dice CUÁNDO: adverbio ⏰.", "instruccion_es": "Lee la pregunta y elige la respuesta correcta." },
+    { "id": "cp17", "subtema": "adverbio", "tipo": "completar", "pregunta_en": "El adverbio dice cómo, cuándo, dónde o ______ pasa algo.", "respuesta": "cuánto", "aceptadas": ["cuanto"], "explicacion_es": "El adverbio responde: cómo, cuándo, dónde, cuánto.", "instruccion_es": "Escribe la palabra que falta." },
+    { "id": "cp18", "subtema": "pronombre", "tipo": "opcion_multiple", "pregunta_en": "¿Cuál palabra es un pronombre?", "opciones": ["él", "mesa", "rápido", "grande"], "correcta": "él", "explicacion_es": "Él reemplaza a un sustantivo (un nombre): pronombre 👉.", "instruccion_es": "Lee la pregunta y elige la respuesta correcta." },
+    { "id": "cp19", "subtema": "pronombre", "tipo": "completar", "pregunta_en": "El pronombre reemplaza al ______ para no repetirlo.", "respuesta": "sustantivo", "aceptadas": ["sustantivo"], "explicacion_es": "En vez de decir «Killian» dos veces, uso «él» 👉.", "instruccion_es": "Escribe la palabra que falta." },
+    { "id": "cp20", "subtema": "pronombre", "tipo": "verdadero_falso", "pregunta_en": "«Nosotros» es un pronombre.", "correcta": true, "explicacion_es": "¡Verdadero! Nosotros reemplaza a un grupo de personas.", "instruccion_es": "¿Es verdadero o falso?" },
+    { "id": "cp21", "subtema": "articulo", "tipo": "opcion_multiple", "pregunta_en": "¿Cuál palabra es un artículo?", "opciones": ["la", "corre", "azul", "hoy"], "correcta": "la", "explicacion_es": "«La» va antes del sustantivo: artículo 📎.", "instruccion_es": "Lee la pregunta y elige la respuesta correcta." },
+    { "id": "cp22", "subtema": "articulo", "tipo": "verdadero_falso", "pregunta_en": "El artículo va antes del sustantivo.", "correcta": true, "explicacion_es": "¡Verdadero! El, la, un, una van antes del sustantivo.", "instruccion_es": "¿Es verdadero o falso?" },
+    { "id": "cp23", "subtema": "sustantivo", "tipo": "unir", "pregunta_en": "Une cada palabra con su clase.", "pares": [
+        { "izquierda": "perro", "derecha": "sustantivo" },
+        { "izquierda": "grande", "derecha": "adjetivo" },
+        { "izquierda": "corre", "derecha": "verbo" },
+        { "izquierda": "rápido", "derecha": "adverbio" }
+      ], "explicacion_es": "¡Muy bien! Sustantivo = qué es, adjetivo = cómo es, verbo = qué hace, adverbio = cómo/cuándo pasa.", "instruccion_es": "Une cada palabra con su clase." },
+    { "id": "cp24", "subtema": "adjetivo", "tipo": "unir", "pregunta_en": "Une cada ejemplo con la clase de palabra que es.", "pares": [
+        { "izquierda": "Panamá", "derecha": "sustantivo propio" },
+        { "izquierda": "feliz", "derecha": "adjetivo" },
+        { "izquierda": "ella", "derecha": "pronombre" },
+        { "izquierda": "el", "derecha": "artículo" }
+      ], "explicacion_es": "¡Excelente! Ya conoces las clases de palabras.", "instruccion_es": "Une cada ejemplo con la clase de palabra que es." }
+  ],
+  "vocabulario": [
+    { "en": "sustantivo", "es": "nombra personas, animales, lugares o cosas", "aceptadas": ["nombra personas, animales, lugares o cosas"] },
+    { "en": "adjetivo", "es": "describe cómo es el sustantivo", "aceptadas": ["describe cómo es el sustantivo"] },
+    { "en": "verbo", "es": "dice lo que alguien hace", "aceptadas": ["dice lo que alguien hace"] },
+    { "en": "adverbio", "es": "dice cómo, cuándo, dónde o cuánto", "aceptadas": ["dice cómo, cuándo, dónde o cuánto"] },
+    { "en": "pronombre", "es": "reemplaza al sustantivo", "aceptadas": ["reemplaza al sustantivo"] },
+    { "en": "artículo", "es": "va antes del sustantivo (el, la, un, una)", "aceptadas": ["va antes del sustantivo"] },
+    { "en": "sustantivo propio", "es": "nombra algo especial, con mayúscula", "aceptadas": ["nombra algo especial, con mayúscula"] },
+    { "en": "sustantivo común", "es": "nombra cosas en general, sin mayúscula", "aceptadas": ["nombra cosas en general, sin mayúscula"] }
+  ]
+}

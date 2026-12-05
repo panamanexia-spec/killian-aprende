@@ -1,0 +1,278 @@
+{
+  "tipo": "agenda",
+  "semana": "2026-12-07",
+  "tareas": [
+    {
+      "id": "w1207-esp-examen",
+      "titulo": "📝 Español: Examen Trimestral",
+      "fecha": "2026-12-07",
+      "entrega": "2026-12-07",
+      "materia": "Español",
+      "evaluacion": "sumativa",
+      "tema": "es-adverbios",
+      "en_casa": [
+        "🔁 Antes de entrar a clase: repasa rapidito 'es-adverbios' y 'es-clases-palabras' (10 minutos).",
+        "Traer la computadora para trabajar Progrentis."
+      ],
+      "detalle": "EXAMEN TRIMESTRAL DE ESPAÑOL. Estudia para trimestral: Lectura 'Mi verano en los Alpes' (libro de texto pág. 138-141); Los Adverbios; Clases de palabras. Estudia resumen y sumativas pegadas en el cuaderno de Español. Inicio: repasa los temas del examen en el salón de clase. Desarrollo: desarrolla correctamente cada ítem del examen. Cierre: revisa y entrega el examen para su evaluación sumativa."
+    },
+    {
+      "id": "w1207-chino-examen",
+      "titulo": "📝 Chino Mandarín: Final Exam B1L9 (Where is the toy)",
+      "fecha": "2026-12-07",
+      "entrega": "2026-12-07",
+      "materia": "Chino Mandarín",
+      "evaluacion": "sumativa",
+      "tema": "chino-b1l9",
+      "en_casa": [
+        "🔁 Antes de entrar a clase: 10 minutos en 'Mis temas' → 'chino-b1l9'."
+      ],
+      "detalle": "Final Exam for B1L9 (Lesson 9, orientation in Mandarin: Where is the toy)."
+    },
+    {
+      "id": "w1207-cs-repaso",
+      "titulo": "🏛️ Ciencias Sociales: repaso general (no es examen nuevo)",
+      "fecha": "2026-12-07",
+      "entrega": "2026-12-07",
+      "materia": "Ciencias Sociales",
+      "evaluacion": "formativa",
+      "en_casa": [
+        "Esto NO es un examen nuevo: es repaso de la evaluación de cierre que ya se hizo el 3/12. Lleve su libro y su cuaderno."
+      ],
+      "detalle": "Repaso general: I: Escucha instrucciones. D: Repaso general de temas. C: Retroalimentación."
+    },
+    {
+      "id": "w1207-sci-review-1",
+      "titulo": "🔬 Science: repaso del examen (feedback, no es examen nuevo)",
+      "fecha": "2026-12-07",
+      "entrega": "2026-12-07",
+      "materia": "Science",
+      "evaluacion": "formativa",
+      "en_casa": [
+        "Esto NO es un examen nuevo: es retroalimentación del examen de Science que ya se hizo el 2/12. Traer lápiz, borrador, sacapuntas y libro."
+      ],
+      "detalle": "Reviews. Beg: revisa las preguntas del examen y recoge feedback. Mid: pregunta cómo les fue. End: sigue trabajando en el libro."
+    },
+    {
+      "id": "w1207-rc-practice-1",
+      "titulo": "🔤 Reading and Composition: práctica de examen (Suffixes/Prefixes)",
+      "fecha": "2026-12-07",
+      "entrega": "2026-12-07",
+      "materia": "Reading and Composition",
+      "evaluacion": "formativa",
+      "tema": "comp-able-ible",
+      "en_casa": [
+        "📚 15 minutos en 'Mis temas' → 'comp-able-ible' (de momento cubre -able/-ible e ir-/il-; faltan -en, -ic, -ty, -ity, inter-, intra-: ver lista de fotos).",
+        "Traer el dispositivo, cargador, cuaderno, libro de texto y útiles escolares."
+      ],
+      "detalle": "PRACTICE EXAM. Students will PRACTICE for the Exam of Suffixes-Prefixes en, ic, ty, ity, inter, intra, able, ible. Research in notebook the practices and textbook pages 18, 21, 32, 54, 58, 87, 90."
+    },
+    {
+      "id": "w1207-math-practice-1",
+      "titulo": "📘 Mathematics: práctica (Textbook Volume 2)",
+      "fecha": "2026-12-08",
+      "entrega": "2026-12-08",
+      "materia": "Mathematics",
+      "evaluacion": "formativa",
+      "en_casa": [
+        "Traer el dispositivo con cargador para la actividad."
+      ],
+      "detalle": "PRACTICE. Students will continue working in their textbook. No es examen esta semana."
+    },
+    {
+      "id": "w1207-cv-estudio-1",
+      "titulo": "📚 Estudiar para Culture and Value (examen jueves 10/12)",
+      "fecha": "2026-12-08",
+      "entrega": "2026-12-08",
+      "materia": "Culture and Value",
+      "evaluacion": "formativa",
+      "charla": "cv-presidente",
+      "en_casa": [
+        "🚨 El jueves 10/12 es el Quarterly Exam de Culture and Value. 15 minutos repasando 'cv-presidente' (liderazgo y presidentes).",
+        "Me falta material de 'Respect and Good Manners', 'Table Manners' y el Mes de la Patria: ver lista de fotos."
+      ],
+      "detalle": "Quarterly Exam: Respect and Good Manners in Culture, Table Manners, Traditional Leadership and Presidents, Patriotic Month of Panama (different important days)."
+    },
+    {
+      "id": "w1207-rc-practice-2",
+      "titulo": "🔤 Reading and Composition: práctica de examen (Suffixes/Prefixes), segunda vez",
+      "fecha": "2026-12-09",
+      "entrega": "2026-12-09",
+      "materia": "Reading and Composition",
+      "evaluacion": "formativa",
+      "tema": "comp-able-ible",
+      "en_casa": [
+        "📚 15 minutos en 'Mis temas' → 'comp-able-ible'.",
+        "Traer el dispositivo, cargador, cuaderno, libro de texto y útiles escolares."
+      ],
+      "detalle": "PRACTICE EXAM (segunda práctica antes del examen real del viernes 11/12)."
+    },
+    {
+      "id": "w1207-math-practice-2",
+      "titulo": "📘 Mathematics: práctica (Textbook Volume 2), continuación",
+      "fecha": "2026-12-09",
+      "entrega": "2026-12-09",
+      "materia": "Mathematics",
+      "evaluacion": "formativa",
+      "en_casa": [
+        "Traer el dispositivo con cargador."
+      ],
+      "detalle": "PRACTICE. Continuación del trabajo en el libro."
+    },
+    {
+      "id": "w1207-esp-caligrafia-1",
+      "titulo": "✍️ Español: Caligrafía (sumativa #9, entrega viernes 11/12)",
+      "fecha": "2026-12-09",
+      "entrega": "2026-12-11",
+      "materia": "Español",
+      "evaluacion": "sumativa",
+      "en_casa": [],
+      "detalle": "Caligrafía: libro de la página 73 a la 111, sumativa #9. Trabajo de clase. Llevar libro de caligrafía, lápiz de escribir y lápices de colores."
+    },
+    {
+      "id": "w1207-folklore",
+      "titulo": "💃 Folklore: revisión de pendientes / cierre de trimestre",
+      "fecha": "2026-12-09",
+      "entrega": "2026-12-09",
+      "materia": "Folklore",
+      "evaluacion": "",
+      "en_casa": [
+        "Traer el cuaderno para que la maestra lo revise."
+      ],
+      "detalle": "Se estará revisando las asignaciones y cerrando el trimestre."
+    },
+    {
+      "id": "w1207-cv-estudio-2",
+      "titulo": "🔁 Repasar mis errores: Culture and Value (mañana es el examen)",
+      "fecha": "2026-12-09",
+      "entrega": "2026-12-09",
+      "materia": "Culture and Value",
+      "evaluacion": "formativa",
+      "charla": "cv-presidente",
+      "en_casa": [
+        "15 minutos repasando 'cv-presidente' y lo que hayamos armado de Respeto/Buenos modales y Mes de la Patria."
+      ],
+      "detalle": "Último repaso antes del Quarterly Exam de Culture and Value del jueves 10/12."
+    },
+    {
+      "id": "w1207-esp-caligrafia-2",
+      "titulo": "✍️ Español: Caligrafía (continuación, sumativa #9)",
+      "fecha": "2026-12-10",
+      "entrega": "2026-12-11",
+      "materia": "Español",
+      "evaluacion": "sumativa",
+      "en_casa": [],
+      "detalle": "Continuación del trabajo de caligrafía. Trabajo de clase; llevar libro de caligrafía, lápiz y lápices de colores."
+    },
+    {
+      "id": "w1207-cs-repaso-2",
+      "titulo": "🏛️ Ciencias Sociales: repaso general (no es examen nuevo)",
+      "fecha": "2026-12-10",
+      "entrega": "2026-12-10",
+      "materia": "Ciencias Sociales",
+      "evaluacion": "formativa",
+      "en_casa": [
+        "Esto NO es un examen nuevo. Lleve su libro y su cuaderno."
+      ],
+      "detalle": "Repaso general: I: Escucha instrucciones. D: Repaso general de temas. C: Retroalimentación."
+    },
+    {
+      "id": "w1207-cv-examen",
+      "titulo": "📝 Culture and Value: Quarterly Exam",
+      "fecha": "2026-12-10",
+      "entrega": "2026-12-10",
+      "materia": "Culture and Value",
+      "evaluacion": "sumativa",
+      "charla": "cv-presidente",
+      "en_casa": [
+        "🔁 Antes de entrar a clase: repasa rapidito 'cv-presidente'.",
+        "Traer cartuchera, lápiz y cuaderno."
+      ],
+      "detalle": "Quarterly Exam: Respect and Good Manners in Culture, Table Manners, Traditional Leadership and Presidents, Patriotic Month of Panama."
+    },
+    {
+      "id": "w1207-sci-review-2",
+      "titulo": "🔬 Science: repaso del examen (feedback, no es examen nuevo)",
+      "fecha": "2026-12-10",
+      "entrega": "2026-12-10",
+      "materia": "Science",
+      "evaluacion": "formativa",
+      "en_casa": [
+        "Traer lápiz, borrador, sacapuntas y libro."
+      ],
+      "detalle": "Reviews. Mismo repaso del 7/12 y 11/12: feedback del examen de Science del 2/12, no es examen nuevo."
+    },
+    {
+      "id": "w1207-rc-estudio-final",
+      "titulo": "📚 Estudiar para Reading and Composition (examen mañana viernes 11/12)",
+      "fecha": "2026-12-10",
+      "entrega": "2026-12-10",
+      "materia": "Reading and Composition",
+      "evaluacion": "formativa",
+      "tema": "comp-able-ible",
+      "en_casa": [
+        "🚨 Mañana viernes 11/12 es el examen de sufijos y prefijos. 15 minutos en 'Mis temas' → 'comp-able-ible', repasando solo errores."
+      ],
+      "detalle": "Último repaso antes del examen de Suffixes-Prefixes del viernes 11/12."
+    },
+    {
+      "id": "w1207-sci-review-3",
+      "titulo": "🔬 Science: repaso del examen (feedback, no es examen nuevo)",
+      "fecha": "2026-12-11",
+      "entrega": "2026-12-11",
+      "materia": "Science",
+      "evaluacion": "formativa",
+      "en_casa": [
+        "Traer lápiz, borrador, sacapuntas y libro. Es el último repaso de Science antes de vacaciones."
+      ],
+      "detalle": "Reviews. Mismo repaso del 7/12 y 10/12: feedback del examen de Science del 2/12, no es examen nuevo."
+    },
+    {
+      "id": "w1207-rc-examen",
+      "titulo": "📝 Reading and Composition: Exam (Suffixes/Prefixes)",
+      "fecha": "2026-12-11",
+      "entrega": "2026-12-11",
+      "materia": "Reading and Composition",
+      "evaluacion": "sumativa y formativa",
+      "tema": "comp-able-ible",
+      "en_casa": [
+        "🔁 Antes de entrar a clase: 10 minutos de repaso en 'comp-able-ible'.",
+        "Traer el dispositivo, cargador, cuaderno, libro de texto y útiles escolares."
+      ],
+      "detalle": "EXAM: Suffixes-Prefixes en, ic, ty, ity, inter, intra, able, ible (libro, págs. 18, 21, 32, 54, 58, 87, 90). ¡Último examen del trimestre! Feliz Navidad y feliz año nuevo (mensaje de la maestra)."
+    }
+  ],
+  "materiales": [
+    {
+      "id": "m1207-esp-compu",
+      "material": "Computadora para trabajar Progrentis",
+      "llevar_el": "2026-12-07",
+      "materia": "Español"
+    },
+    {
+      "id": "m1207-esp-caligrafia",
+      "material": "Libro de caligrafía, lápiz de escribir y lápices de colores",
+      "llevar_el": "2026-12-09",
+      "materia": "Español"
+    },
+    {
+      "id": "m1207-folklore-cuaderno",
+      "material": "Cuaderno para revisión",
+      "llevar_el": "2026-12-09",
+      "materia": "Folklore"
+    },
+    {
+      "id": "m1207-cv-cartuchera",
+      "material": "Cartuchera, lápiz y cuaderno",
+      "llevar_el": "2026-12-10",
+      "materia": "Culture and Value"
+    }
+  ],
+  "videos": [],
+  "notas_para_mama": [
+    "📅 Exámenes REALES de esta semana, en orden: 1) Lunes 7/12 → Español (examen trimestral) y Chino Mandarín (Final Exam B1L9). 2) Jueves 10/12 → Culture and Value (Quarterly Exam). 3) Viernes 11/12 → Reading and Composition (sufijos y prefijos, último examen del trimestre).",
+    "ℹ️ Lo que aparece varios días como 'Science: repaso' y 'Ciencias Sociales: repaso general' NO son exámenes nuevos: son clases de retroalimentación de los exámenes que ya se hicieron (Science el 2/12, Sociales el 3/12). Los puse en la agenda solo para que no te sorprenda verlos, pero no necesitan estudio nuevo.",
+    "❓ Esta agenda oficial no trae examen de Educación Física ni de Artística/Francés esta semana. Antes tenía anotado (de un horario oficial que me diste) que eran el 9/12 (Artística y Francés) y el 10/12 (junto con Educación Física). ¿Siguen esas fechas o ya cambiaron? Avísame para no dejar a Killian sin repasar algo que sí entra, o preparar algo que ya no hace falta.",
+    "✅ Ya armé un tema nuevo 'Clases de palabras' (sustantivo, adjetivo, verbo, adverbio) para el examen de Español, con conocimiento general, sin necesitar fotos tuyas."
+  ]
+}

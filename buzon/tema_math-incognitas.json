@@ -1,0 +1,115 @@
+{
+  "tipo": "tema",
+  "id": "math-incognitas",
+  "materia": "Math",
+  "titulo": "Determining Unknowns in Equations (multiply & divide)",
+  "titulo_es": "Encontrar el número que falta (multiplicar y dividir)",
+  "idioma": "en",
+  "fecha_examen": "2026-11-30",
+  "preguntas_por_ronda": 20,
+  "subtemas": ["falta-producto", "falta-factor", "falta-divisor", "mismo-valor", "problemas", "concepto"],
+  "resumen": [
+    { "en": "PART 1: What is the unknown?", "es": "PARTE 1: ¿Qué es el número que falta?", "emoji": "🟦" },
+    { "en": "The unknown is the box (☐). It can be the product, a factor, or the divisor.", "es": "El número que falta es el cuadrito (☐). Puede faltar el resultado, uno de los números que multiplicas, o el número que divide.", "emoji": "❓" },
+    { "en": "Multiplication and division are a family: 3 × 6 = 18, so 18 ÷ 6 = 3 and 18 ÷ 3 = 6.", "es": "Multiplicar y dividir son familia: si 3 × 6 = 18, entonces 18 ÷ 6 = 3 y 18 ÷ 3 = 6. Son los mismos 3 números acomodados distinto.", "emoji": "👨‍👩‍👦" },
+    { "en": "PART 2: Finding the product (☐ × ☐ = ?)", "es": "PARTE 2: Si falta el resultado", "emoji": "🟩" },
+    { "en": "4 × 7 = ☐ → multiply the two numbers you have.", "es": "4 × 7 = ☐ → multiplica los dos números que ya tienes: 4 × 7 = 28.", "emoji": "✖️" },
+    { "en": "PART 3: Finding a missing factor (☐ × 6 = 42)", "es": "PARTE 3: Si falta un factor (el número que multiplica)", "emoji": "🟨" },
+    { "en": "To find a missing factor, turn it into division: 42 ÷ 6 = 7, so ☐ = 7.", "es": "Truco: convierte el problema en una división. ☐ × 6 = 42 → 42 ÷ 6 = 7. El número que falta es 7.", "emoji": "🔄" },
+    { "en": "Check: put your answer back in. 7 × 6 = 42. ✔", "es": "Comprueba: pon tu respuesta en el cuadrito y multiplica. Si te da el mismo resultado, ¡está bien!", "emoji": "✅" },
+    { "en": "PART 4: Finding a missing divisor (36 ÷ ☐ = 4)", "es": "PARTE 4: Si falta el divisor (el número que divide)", "emoji": "🟧" },
+    { "en": "To find a missing divisor, turn it into multiplication: 4 × ☐ = 36, so ☐ = 9.", "es": "Truco: dalo vuelta a una multiplicación. 36 ÷ ☐ = 4 → 4 × ☐ = 36 → ☐ = 9.", "emoji": "🔁" },
+    { "en": "PART 5: Equations with the same unknown", "es": "PARTE 5: Comparar varias ecuaciones", "emoji": "🟥" },
+    { "en": "Solve each equation first. Then compare the numbers you found.", "es": "Resuelve cada ecuación por separado. Después compara: la que da un número DIFERENTE a las demás es la respuesta.", "emoji": "🔍" },
+    { "en": "8 × ☐ = 56 → ☐ = 7. But 5 × ☐ = 30 → ☐ = 6. These are NOT the same.", "es": "Ejemplo: 8 × ☐ = 56 da 7, pero 5 × ☐ = 30 da 6. Son distintos: uno de los dos es el que no combina con los demás.", "emoji": "⚖️" },
+    { "en": "PART 6: Word problems", "es": "PARTE 6: Problemas con cuento", "emoji": "🟪" },
+    { "en": "'Sharing equally' (people get the same amount) → division, the unknown is how many groups or how many in each group.", "es": "Si el cuento dice 'repartir entre' o 'cada persona recibe lo mismo' → es una división. Lo que falta es cuántos grupos hay, o cuántos le tocan a cada uno.", "emoji": "🤝" },
+    { "en": "'Groups of the same size, altogether' → multiplication.", "es": "Si el cuento dice 'grupos del mismo tamaño' y pregunta 'cuántos en total' → es una multiplicación.", "emoji": "📦" }
+  ],
+  "lecciones": [
+    {
+      "subtema": "falta-factor",
+      "emoji": "🔄",
+      "titulo": "Si falta un factor, hazlo división",
+      "pasos": [
+        "Mira cuál de los dos números NO tiene el cuadrito: ese es el que ya conoces junto con el resultado.",
+        "Divide el resultado entre ese número.",
+        "Ese es el número que faltaba. Compruébalo multiplicando de nuevo."
+      ],
+      "ejemplo": "☐ × 6 = 42 → 42 ÷ 6 = 7 → ☐ = 7. Comprueba: 7 × 6 = 42. ✔",
+      "truco": "El resultado (el número más grande) siempre se divide entre el número que SÍ conoces."
+    },
+    {
+      "subtema": "falta-divisor",
+      "emoji": "🔁",
+      "titulo": "Si falta el divisor, hazlo multiplicación",
+      "pasos": [
+        "Mira el resultado de la división (el número después del =) y el número que se está repartiendo.",
+        "Pregúntate: ¿por cuánto tengo que multiplicar este resultado para llegar al número grande?",
+        "Ese número es el que faltaba."
+      ],
+      "ejemplo": "36 ÷ ☐ = 4 → 4 × ☐ = 36 → ☐ = 9. Comprueba: 36 ÷ 9 = 4. ✔",
+      "truco": "Piensa en la tabla de multiplicar del resultado: ¿qué número multiplicado por 4 te da 36?"
+    },
+    {
+      "subtema": "mismo-valor",
+      "emoji": "⚖️",
+      "titulo": "Encontrar la ecuación diferente",
+      "pasos": [
+        "Resuelve las 4 ecuaciones, una por una, en tu hoja de cuadritos.",
+        "Escribe al lado de cada una el número que encontraste.",
+        "Busca cuál número es distinto a los otros 3: esa es tu respuesta."
+      ],
+      "ejemplo": "A) 8×☐=56 → 7 · B) 5×☐=30 → 6 · C) 24÷☐=4 → 6 · D) ☐=3×2 → 6. La diferente es la A (7).",
+      "truco": "No te adivines: resuelve las 4, aunque te tome un poco más de tiempo. Así no te equivocas."
+    },
+    {
+      "emoji": "🛡️",
+      "titulo": "Nunca en blanco / revisa antes de entregar",
+      "pasos": [
+        "¿Respondiste TODAS las preguntas? Ninguna en blanco.",
+        "¿Comprobaste tu respuesta multiplicando o dividiendo de nuevo?",
+        "¿Tu letra se entiende? No taches: si te equivocas, pon una rayita y escribe al lado."
+      ],
+      "truco": "Si no sabes por dónde empezar, escribe la familia de operaciones: con los números que tienes, ¿qué otras 2 cuentas puedes armar?"
+    }
+  ],
+  "preguntas": [
+    { "id": "pr1", "subtema": "falta-producto", "tipo": "completar", "pregunta_en": "4 × 7 = ______", "instruccion_es": "Escribe solo el número.", "respuesta": "28", "aceptadas": [], "explicacion_es": "4 × 7 = 28. Multiplica los dos números que tienes. ✅" },
+    { "id": "pr2", "subtema": "falta-producto", "tipo": "completar", "pregunta_en": "6 × 9 = ______", "instruccion_es": "Escribe solo el número.", "respuesta": "54", "aceptadas": [], "explicacion_es": "6 × 9 = 54. ✅" },
+    { "id": "pr3", "subtema": "falta-producto", "tipo": "completar", "pregunta_en": "3 × 6 = ______", "instruccion_es": "Escribe solo el número.", "respuesta": "18", "aceptadas": [], "explicacion_es": "3 × 6 = 18. ✅" },
+    { "id": "ff1", "subtema": "falta-factor", "tipo": "completar", "pregunta_en": "______ × 6 = 42", "pregunta_es": "¿Qué número multiplicado por 6 da 42?", "instruccion_es": "Escribe solo el número que falta.", "respuesta": "7", "aceptadas": [], "explicacion_es": "Hazlo división: 42 ÷ 6 = 7. Comprueba: 7 × 6 = 42. ✅", "pista_es": "Piensa en la tabla del 6: ¿cuántas veces el 6 para llegar a 42?" },
+    { "id": "ff2", "subtema": "falta-factor", "tipo": "completar", "pregunta_en": "8 × ______ = 56", "pregunta_es": "¿Por qué número hay que multiplicar el 8 para que dé 56?", "instruccion_es": "Escribe solo el número que falta.", "respuesta": "7", "aceptadas": [], "explicacion_es": "56 ÷ 8 = 7. Comprueba: 8 × 7 = 56. ✅" },
+    { "id": "ff3", "subtema": "falta-factor", "tipo": "completar", "pregunta_en": "______ × 9 = 63", "pregunta_es": "¿Qué número multiplicado por 9 da 63?", "instruccion_es": "Escribe solo el número que falta.", "respuesta": "7", "aceptadas": [], "explicacion_es": "63 ÷ 9 = 7. Comprueba: 7 × 9 = 63. ✅" },
+    { "id": "ff4", "subtema": "falta-factor", "tipo": "completar", "pregunta_en": "5 × ______ = 45", "pregunta_es": "¿Por qué número hay que multiplicar el 5 para que dé 45?", "instruccion_es": "Escribe solo el número que falta.", "respuesta": "9", "aceptadas": [], "explicacion_es": "45 ÷ 5 = 9. Comprueba: 5 × 9 = 45. ✅" },
+    { "id": "ff5", "subtema": "falta-factor", "tipo": "completar", "pregunta_en": "7 × ______ = 56", "pregunta_es": "¿Por qué número hay que multiplicar el 7 para que dé 56?", "instruccion_es": "Escribe solo el número que falta.", "respuesta": "8", "aceptadas": [], "explicacion_es": "56 ÷ 7 = 8. Comprueba: 7 × 8 = 56. ✅" },
+    { "id": "fd1", "subtema": "falta-divisor", "tipo": "completar", "pregunta_en": "36 ÷ ______ = 4", "pregunta_es": "¿Entre qué número hay que dividir 36 para que dé 4?", "instruccion_es": "Escribe solo el número que falta.", "respuesta": "9", "aceptadas": [], "explicacion_es": "Hazlo multiplicación: 4 × ☐ = 36 → ☐ = 9. Comprueba: 36 ÷ 9 = 4. ✅", "pista_es": "¿Por qué número se multiplica el 4 para llegar a 36?" },
+    { "id": "fd2", "subtema": "falta-divisor", "tipo": "completar", "pregunta_en": "49 ÷ ______ = 7", "pregunta_es": "¿Entre qué número hay que dividir 49 para que dé 7?", "instruccion_es": "Escribe solo el número que falta.", "respuesta": "7", "aceptadas": [], "explicacion_es": "7 × ☐ = 49 → ☐ = 7. Comprueba: 49 ÷ 7 = 7. ✅" },
+    { "id": "fd3", "subtema": "falta-divisor", "tipo": "completar", "pregunta_en": "54 ÷ ______ = 6", "pregunta_es": "¿Entre qué número hay que dividir 54 para que dé 6?", "instruccion_es": "Escribe solo el número que falta.", "respuesta": "9", "aceptadas": [], "explicacion_es": "6 × ☐ = 54 → ☐ = 9. Comprueba: 54 ÷ 9 = 6. ✅" },
+    { "id": "fd4", "subtema": "falta-divisor", "tipo": "completar", "pregunta_en": "72 ÷ ______ = 8", "pregunta_es": "¿Entre qué número hay que dividir 72 para que dé 8?", "instruccion_es": "Escribe solo el número que falta.", "respuesta": "9", "aceptadas": [], "explicacion_es": "8 × ☐ = 72 → ☐ = 9. Comprueba: 72 ÷ 9 = 8. ✅" },
+    { "id": "fd5", "subtema": "falta-divisor", "tipo": "completar", "pregunta_en": "24 ÷ ______ = 8", "pregunta_es": "¿Entre qué número hay que dividir 24 para que dé 8?", "instruccion_es": "Escribe solo el número que falta.", "respuesta": "3", "aceptadas": [], "explicacion_es": "8 × ☐ = 24 → ☐ = 3. Comprueba: 24 ÷ 3 = 8. ✅" },
+    { "id": "mv1", "subtema": "mismo-valor", "tipo": "opcion_multiple", "pregunta_en": "Which equation does NOT have the same unknown number as the others?", "pregunta_es": "¿Cuál ecuación NO tiene el mismo número que falta que las demás?", "instruccion_es": "Resuelve las 4 y compara.", "opciones": ["8 × ☐ = 56", "5 × ☐ = 30", "24 ÷ ☐ = 4", "☐ = 3 × 2"], "correcta": "8 × ☐ = 56", "explicacion_es": "8×☐=56 da 7. Las otras tres dan 6 (5×6=30, 24÷6=4, 3×2=6). La diferente es 8×☐=56." },
+    { "id": "mv2", "subtema": "mismo-valor", "tipo": "opcion_multiple", "pregunta_en": "Which equation does NOT have the same unknown number as the others?", "pregunta_es": "¿Cuál ecuación NO tiene el mismo número que falta que las demás?", "instruccion_es": "Resuelve las 4 y compara.", "opciones": ["2 × ☐ = 14", "63 ÷ ☐ = 9", "5 × ☐ = 35", "27 = 3 × ☐"], "correcta": "27 = 3 × ☐", "explicacion_es": "2×☐=14, 63÷☐=9 y 5×☐=35 dan todos 7. Pero 27=3×☐ da 9. La diferente es esa." },
+    { "id": "mv3", "subtema": "mismo-valor", "tipo": "opcion_multiple", "pregunta_en": "Which equation does NOT have the same unknown number as the others?", "pregunta_es": "¿Cuál ecuación NO tiene el mismo número que falta que las demás?", "instruccion_es": "Resuelve las 4 y compara.", "opciones": ["4 × ☐ = 24", "30 ÷ ☐ = 5", "☐ = 2 × 3", "45 ÷ ☐ = 5"], "correcta": "45 ÷ ☐ = 5", "explicacion_es": "4×☐=24, 30÷☐=5 y ☐=2×3 dan todos 6. Pero 45÷☐=5 da 9. La diferente es esa." },
+    { "id": "pb1", "subtema": "problemas", "tipo": "opcion_multiple", "pregunta_en": "There were 6 people sharing some erasers. Each person got 3 erasers. Which equation matches this story?", "pregunta_es": "Había 6 personas repartiéndose borradores. A cada una le tocaron 3. ¿Qué ecuación va con este cuento?", "instruccion_es": "Piensa: ¿es una multiplicación o una división?", "opciones": ["☐ ÷ 6 = 3", "☐ + 6 = 3", "6 + 3 = ☐", "☐ - 6 = 3"], "correcta": "☐ ÷ 6 = 3", "explicacion_es": "«Repartir entre 6 personas, a cada una le tocan 3» es una división: el total de borradores (☐) dividido entre 6 personas da 3 cada una. ☐ ÷ 6 = 3." },
+    { "id": "pb2", "subtema": "problemas", "tipo": "completar", "pregunta_en": "There were 6 groups of erasers. Each group had 3 erasers. How many erasers were there altogether?\n6 × 3 = ______", "pregunta_es": "Había 6 grupos de borradores. Cada grupo tenía 3. ¿Cuántos borradores había en total?", "instruccion_es": "Escribe solo el número.", "respuesta": "18", "aceptadas": [], "explicacion_es": "«Grupos del mismo tamaño, cuántos en total» = multiplicación. 6 × 3 = 18." },
+    { "id": "pb3", "subtema": "problemas", "tipo": "completar", "pregunta_en": "6 people are sharing some erasers equally. Each person gets 7 erasers. How many erasers are there altogether?\n6 × 7 = ______", "pregunta_es": "6 personas se reparten borradores en partes iguales. A cada una le tocan 7. ¿Cuántos borradores hay en total?", "instruccion_es": "Escribe solo el número.", "respuesta": "42", "aceptadas": [], "explicacion_es": "Si cada una de las 6 personas recibe 7, el total es 6 × 7 = 42." },
+    { "id": "ct1", "subtema": "concepto", "tipo": "verdadero_falso", "pregunta_en": "If 3 × 6 = 18, then 18 ÷ 6 = 3.", "pregunta_es": "Si 3 × 6 = 18, entonces 18 ÷ 6 = 3.", "correcta": true, "explicacion_es": "¡Verdadero! Multiplicar y dividir son familia: los mismos 3 números, acomodados distinto. 👨‍👩‍👦" },
+    { "id": "ct2", "subtema": "concepto", "tipo": "verdadero_falso", "pregunta_en": "To find a missing factor, like ☐ × 6 = 42, you should add 6 to 42.", "pregunta_es": "Para encontrar un factor que falta, como ☐ × 6 = 42, hay que sumarle 6 al 42.", "correcta": false, "explicacion_es": "¡Falso! Para un factor que falta, divides: 42 ÷ 6 = 7. No se suma." },
+    { "id": "ct3", "subtema": "concepto", "tipo": "verdadero_falso", "pregunta_en": "To find a missing divisor, like 36 ÷ ☐ = 4, you can turn it into a multiplication problem.", "pregunta_es": "Para encontrar un divisor que falta, como 36 ÷ ☐ = 4, puedes convertirlo en una multiplicación.", "correcta": true, "explicacion_es": "¡Verdadero! 36 ÷ ☐ = 4 es lo mismo que 4 × ☐ = 36. Así es más fácil encontrar el número." },
+    { "id": "ct4", "subtema": "concepto", "tipo": "verdadero_falso", "pregunta_en": "You should always check your answer by multiplying or dividing again.", "pregunta_es": "Siempre debes comprobar tu respuesta volviendo a multiplicar o dividir.", "correcta": true, "explicacion_es": "¡Verdadero! Comprobar te ayuda a encontrar errores antes de entregar el examen. 🛡️" },
+    { "id": "un1", "subtema": "falta-factor", "tipo": "unir", "pregunta_en": "Match the equation with the operation you use to solve it.", "pregunta_es": "Une la ecuación con la operación que usas para resolverla.", "instruccion_es": "Une cada ecuación con cómo la resuelves.", "pares": [ {"izquierda": "☐ × 6 = 42", "derecha": "Dividir (42 ÷ 6)"}, {"izquierda": "36 ÷ ☐ = 4", "derecha": "Multiplicar (4 × algo = 36)"}, {"izquierda": "4 × 7 = ☐", "derecha": "Multiplicar (4 × 7)"}, {"izquierda": "49 ÷ 7 = ☐", "derecha": "Dividir (49 ÷ 7)"} ], "explicacion_es": "Si falta un factor, divides. Si falta el divisor, multiplicas. Si no falta nada más que el resultado, haces la operación que dice el problema." }
+  ],
+  "vocabulario": [
+    { "en": "unknown", "es": "el número que falta", "aceptadas": ["incógnita", "incognita"], "ejemplo_en": "Find the unknown number.", "ejemplo_es": "Encuentra el número que falta." },
+    { "en": "factor", "es": "factor", "aceptadas": [], "ejemplo_en": "6 and 7 are factors of 42.", "ejemplo_es": "6 y 7 son factores de 42." },
+    { "en": "product", "es": "producto (resultado de multiplicar)", "aceptadas": ["producto", "resultado"], "ejemplo_en": "The product of 4 and 7 is 28.", "ejemplo_es": "El producto de 4 y 7 es 28." },
+    { "en": "divisor", "es": "divisor (entre qué número divides)", "aceptadas": ["divisor"], "ejemplo_en": "In 36 ÷ 9, the divisor is 9.", "ejemplo_es": "En 36 ÷ 9, el divisor es 9." },
+    { "en": "quotient", "es": "cociente (resultado de dividir)", "aceptadas": ["cociente", "resultado"], "ejemplo_en": "The quotient of 36 ÷ 9 is 4.", "ejemplo_es": "El cociente de 36 ÷ 9 es 4." },
+    { "en": "equation", "es": "ecuación", "aceptadas": [], "ejemplo_en": "Solve the equation.", "ejemplo_es": "Resuelve la ecuación." },
+    { "en": "altogether", "es": "en total", "aceptadas": ["total"], "ejemplo_en": "How many altogether?", "ejemplo_es": "¿Cuántos en total?" },
+    { "en": "sharing equally", "es": "repartir en partes iguales", "aceptadas": ["repartir", "en partes iguales"], "ejemplo_en": "6 people sharing equally.", "ejemplo_es": "6 personas repartiendo en partes iguales." },
+    { "en": "groups", "es": "grupos", "aceptadas": ["grupo"], "ejemplo_en": "There were 6 groups.", "ejemplo_es": "Había 6 grupos." },
+    { "en": "solution", "es": "solución (la respuesta)", "aceptadas": ["solución", "respuesta"], "ejemplo_en": "What is the solution?", "ejemplo_es": "¿Cuál es la solución?" }
+  ]
+}
