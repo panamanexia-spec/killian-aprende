@@ -1,0 +1,647 @@
+{
+  "tipo": "tema",
+  "id": "soc-cooperativismo",
+  "titulo": "El cooperativismo",
+  "titulo_es": "El cooperativismo",
+  "materia": "Ciencias Sociales",
+  "idioma": "es",
+  "fecha_examen": "2026-12-03",
+  "preguntas_por_ronda": 20,
+  "subtemas": [
+    "concepto",
+    "principios",
+    "comparacion",
+    "simbolo",
+    "bandera",
+    "glosario"
+  ],
+  "vocabulario_pregunta_es": "¿Qué es o qué significa?",
+  "resumen": [
+    {
+      "en": "PARTE 1: El cooperativismo",
+      "es": "Lee despacito 👇",
+      "emoji": "🟦"
+    },
+    {
+      "en": "El cooperativismo es una herramienta que permite a las comunidades y a los grupos humanos unirse para lograr el bien común.",
+      "es": "Unirse para ayudarse todos.",
+      "emoji": "🤝"
+    },
+    {
+      "en": "El cooperativismo busca desarrollar el valor de la cooperación, la igualdad, la justicia, la equidad y el trabajo en equipo.",
+      "es": "Valores importantes.",
+      "emoji": "💚"
+    },
+    {
+      "en": "Las cooperativas no se crean solo para obtener fines económicos, sino para mejorar la situación social de sus asociados.",
+      "es": "No es solo por dinero.",
+      "emoji": "👨‍👩‍👧‍👦"
+    },
+    {
+      "en": "En una cooperativa, las personas que la forman son asociados y no simples clientes.",
+      "es": "Asociados, no clientes.",
+      "emoji": "🙋"
+    },
+    {
+      "en": "Las cooperativas no producen ganancias, sino excedentes que se reparten de acuerdo con el esfuerzo aportado por cada asociado.",
+      "es": "Se reparte según el esfuerzo.",
+      "emoji": "⚖️"
+    },
+    {
+      "en": "Respuesta modelo de 3 oraciones: El cooperativismo es una herramienta que une a comunidades y grupos humanos para lograr el bien común. Busca desarrollar la cooperación, la igualdad y el trabajo en equipo. Por ejemplo, reparte los excedentes según el esfuerzo de cada asociado.",
+      "es": "Así se responde completo.",
+      "emoji": "✍️"
+    },
+    {
+      "en": "PARTE 2: Los principios del cooperativismo",
+      "es": "Lee despacito 👇",
+      "emoji": "🟩"
+    },
+    {
+      "en": "Un principio del cooperativismo es la membresía abierta y voluntaria.",
+      "es": "Nadie te obliga a entrar.",
+      "emoji": "🚪"
+    },
+    {
+      "en": "Otro principio del cooperativismo es el control democrático de los miembros.",
+      "es": "Todos deciden juntos.",
+      "emoji": "🗳️"
+    },
+    {
+      "en": "También son principios del cooperativismo la autonomía e independencia, la educación, el entretenimiento y la información, y el compromiso con la comunidad.",
+      "es": "Independencia, aprender y ayudar a la comunidad.",
+      "emoji": "📘"
+    },
+    {
+      "en": "PARTE 3: Cooperativa y empresa capitalista",
+      "es": "Lee despacito 👇",
+      "emoji": "🟨"
+    },
+    {
+      "en": "En una empresa cooperativa las personas tienen voz y voto; en una empresa capitalista las personas no tienen ni voz ni voto.",
+      "es": "Cooperativa: todos opinan.",
+      "emoji": "🗣️"
+    },
+    {
+      "en": "En la cooperativa el número de asociados es ilimitado; en la capitalista el número de socios es limitado.",
+      "es": "Cooperativa: pueden entrar todos los que quieran.",
+      "emoji": "♾️"
+    },
+    {
+      "en": "La empresa cooperativa se gobierna con la participación de todos los socios; la empresa capitalista es administrada por un número reducido de personas.",
+      "es": "Cooperativa: deciden todos.",
+      "emoji": "🏛️"
+    },
+    {
+      "en": "En la cooperativa los socios buscan dar servicios y obtener beneficios; en la capitalista el socio mayor busca obtener ganancias y beneficiarse sobre otro.",
+      "es": "Cooperativa: ayudar a todos por igual.",
+      "emoji": "🎯"
+    },
+    {
+      "en": "Una empresa capitalista se basa en que la titularidad de los recursos productivos es privada, y promueve la propiedad privada y la competencia.",
+      "es": "Capitalista: de un dueño, con competencia.",
+      "emoji": "🏢"
+    },
+    {
+      "en": "Respuesta modelo de 3 oraciones: En la cooperativa las personas tienen voz y voto y el número de socios es ilimitado. Se gobierna con la participación de todos. En la capitalista no tienen voz ni voto y el socio mayor busca ganancias.",
+      "es": "Así se responde completo.",
+      "emoji": "✍️"
+    },
+    {
+      "en": "PARTE 4: El símbolo del cooperativismo",
+      "es": "Lee despacito 👇",
+      "emoji": "🟧"
+    },
+    {
+      "en": "El símbolo del cooperativismo es el árbol de pino, que representa la perennidad, la perseverancia y la solidaridad.",
+      "es": "El pino: seguir siempre adelante.",
+      "emoji": "🌲"
+    },
+    {
+      "en": "Los dos pinos unidos simbolizan la hermandad, la unión y la necesidad de un trabajo conjunto.",
+      "es": "Dos pinos = trabajar juntos.",
+      "emoji": "🌲🌲"
+    },
+    {
+      "en": "El círculo del símbolo representa la eternidad, sin horizonte final, y el mundo que todo lo contiene.",
+      "es": "El círculo = para siempre.",
+      "emoji": "⭕"
+    },
+    {
+      "en": "El fondo amarillo oro del símbolo recrea la idea del Sol como fuente de luz y de vida.",
+      "es": "Amarillo = el Sol.",
+      "emoji": "☀️"
+    },
+    {
+      "en": "El color verde oscuro del símbolo se asemeja al color de la clorofila, principio vital de la naturaleza.",
+      "es": "Verde = la vida de las plantas.",
+      "emoji": "🍃"
+    },
+    {
+      "en": "PARTE 5: La bandera del cooperativismo",
+      "es": "Lee despacito 👇",
+      "emoji": "🟥"
+    },
+    {
+      "en": "El 6 de diciembre de 2014 el Congreso Nacional de Cooperativas decidió cambiar la bandera por una nueva que tiene inscrita la palabra COOP.",
+      "es": "Bandera nueva desde 2014.",
+      "emoji": "🚩"
+    },
+    {
+      "en": "Esta bandera había sido propuesta por la Alianza Cooperativa Internacional, en el Congreso Mundial de Cooperativas realizado en Quebec, Canadá.",
+      "es": "Nació en Canadá.",
+      "emoji": "🍁"
+    },
+    {
+      "en": "Panamá adoptó esta nueva bandera el 20 de mayo de 2022.",
+      "es": "Panamá la adoptó en 2022.",
+      "emoji": "🇵🇦"
+    },
+    {
+      "en": "Los valores cooperativos de la bandera son: Solidaridad, Ayuda mutua, Responsabilidad, Equidad, Igualdad y Democracia.",
+      "es": "6 valores en la bandera.",
+      "emoji": "⭐"
+    },
+    {
+      "en": "PARTE 6: Vocabulario",
+      "es": "Lee despacito 👇",
+      "emoji": "🔤"
+    },
+    {
+      "en": "Agiotista es la persona que presta dinero con intereses excesivos; también se le llama usurero.",
+      "es": "Presta dinero cobrando de más.",
+      "emoji": "💰"
+    },
+    {
+      "en": "Crédito es la cantidad de dinero u otro medio de pago que una persona o entidad bancaria presta a otro, bajo determinadas condiciones de devolución.",
+      "es": "Dinero prestado.",
+      "emoji": "🏦"
+    },
+    {
+      "en": "Equidad es justicia e imparcialidad en un trato o reparto.",
+      "es": "Repartir con justicia.",
+      "emoji": "⚖️"
+    },
+    {
+      "en": "Excedentes es la parte de la producción que sobra una vez cubiertas las necesidades básicas y el consumo corriente.",
+      "es": "Lo que sobra después de cubrir lo básico.",
+      "emoji": "🧮"
+    }
+  ],
+  "lecciones": [
+    {
+      "subtema": "comparacion",
+      "emoji": "⚖️",
+      "titulo": "Cooperativa vs. empresa capitalista",
+      "pasos": [
+        "Cooperativa: voz y voto, socios ilimitados, deciden todos, buscan servicios para todos.",
+        "Capitalista: sin voz ni voto, socios limitados, deciden pocos, el dueño busca ganancia."
+      ],
+      "truco": "Cooperativa = TODOS. Capitalista = UNOS POCOS."
+    },
+    {
+      "subtema": "simbolo",
+      "emoji": "🌲",
+      "titulo": "El símbolo del cooperativismo",
+      "pasos": [
+        "Dos pinos = unión y trabajo en equipo.",
+        "Círculo = eternidad, sin final.",
+        "Amarillo = el Sol, fuente de vida.",
+        "Verde oscuro = la clorofila de las plantas."
+      ]
+    },
+    {
+      "emoji": "🍀",
+      "titulo": "Nunca en blanco",
+      "pasos": [
+        "Lee la pregunta dos veces.",
+        "Si no sabes, escribe tu mejor idea.",
+        "Al final revisa que todas tengan respuesta."
+      ],
+      "truco": "Línea vacía = cero. ¡Siempre escribe algo! ✍️"
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "c1",
+      "subtema": "concepto",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿Qué es el cooperativismo?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": [
+        "Una herramienta que permite a las comunidades y a los grupos humanos unirse para lograr el bien común",
+        "Un juego de mesa",
+        "Un tipo de examen",
+        "Una fiesta escolar"
+      ],
+      "correcta": "Una herramienta que permite a las comunidades y a los grupos humanos unirse para lograr el bien común",
+      "explicacion_es": "El cooperativismo une a las personas para lograr el bien de todos."
+    },
+    {
+      "id": "c2",
+      "subtema": "concepto",
+      "tipo": "completar",
+      "pregunta_en": "El cooperativismo busca desarrollar el valor de la cooperación, la igualdad, la justicia, la equidad y el trabajo en ______.",
+      "instruccion_es": "Escribe la palabra que falta.",
+      "respuesta": "equipo",
+      "aceptadas": [],
+      "explicacion_es": "Trabajo en equipo: todos colaboran.",
+      "pista_es": "Lo contrario de trabajar solo"
+    },
+    {
+      "id": "c3",
+      "subtema": "concepto",
+      "tipo": "verdadero_falso",
+      "pregunta_en": "Las cooperativas se crean solo para obtener fines económicos.",
+      "instruccion_es": "¿Es verdadero o falso?",
+      "correcta": false,
+      "explicacion_es": "Falso: también buscan mejorar la situación social de sus asociados."
+    },
+    {
+      "id": "c4",
+      "subtema": "concepto",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "En una cooperativa, ¿cómo se le llama a las personas que la forman?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": ["Asociados", "Clientes", "Jefes", "Turistas"],
+      "correcta": "Asociados",
+      "explicacion_es": "Son asociados, no simples clientes."
+    },
+    {
+      "id": "c5",
+      "subtema": "concepto",
+      "tipo": "completar",
+      "pregunta_en": "Las cooperativas no producen ganancias, sino ______ que se reparten según el esfuerzo de cada asociado.",
+      "instruccion_es": "Escribe la palabra que falta.",
+      "respuesta": "excedentes",
+      "aceptadas": ["excedente"],
+      "explicacion_es": "Excedente = lo que sobra, y se reparte entre los asociados.",
+      "pista_es": "Empieza con exc…"
+    },
+    {
+      "id": "c6",
+      "subtema": "principios",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿Cuál de estos es un principio del cooperativismo?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": [
+        "Membresía abierta y voluntaria",
+        "Competencia entre los socios",
+        "Ganancia para un solo dueño",
+        "Desigualdad entre los miembros"
+      ],
+      "correcta": "Membresía abierta y voluntaria",
+      "explicacion_es": "Nadie te obliga a entrar: es abierta y voluntaria."
+    },
+    {
+      "id": "c7",
+      "subtema": "principios",
+      "tipo": "unir",
+      "pregunta_en": "Une cada principio del cooperativismo con su idea.",
+      "instruccion_es": "Une cada principio con su idea.",
+      "pares": [
+        { "izquierda": "Membresía", "derecha": "Abierta y voluntaria" },
+        { "izquierda": "Control", "derecha": "Democrático de los miembros" },
+        { "izquierda": "Autonomía", "derecha": "E independencia" },
+        { "izquierda": "Compromiso", "derecha": "Con la comunidad" }
+      ],
+      "explicacion_es": "Estos son 4 de los principios del cooperativismo."
+    },
+    {
+      "id": "c8",
+      "subtema": "principios",
+      "tipo": "completar",
+      "pregunta_en": "Uno de los principios del cooperativismo es el control ______ de los miembros.",
+      "instruccion_es": "Escribe la palabra que falta.",
+      "respuesta": "democrático",
+      "aceptadas": ["democratico"],
+      "explicacion_es": "Control democrático: todos deciden juntos.",
+      "pista_es": "Empieza con d…"
+    },
+    {
+      "id": "c9",
+      "subtema": "comparacion",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "En una empresa cooperativa, ¿qué tienen las personas?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": ["Voz y voto", "Solo voz", "Ni voz ni voto", "Solo voto"],
+      "correcta": "Voz y voto",
+      "explicacion_es": "En la cooperativa todos opinan y deciden."
+    },
+    {
+      "id": "c10",
+      "subtema": "comparacion",
+      "tipo": "verdadero_falso",
+      "pregunta_en": "En una empresa capitalista las personas no tienen ni voz ni voto.",
+      "instruccion_es": "¿Es verdadero o falso?",
+      "correcta": true,
+      "explicacion_es": "Verdadero: en la capitalista deciden pocas personas."
+    },
+    {
+      "id": "c11",
+      "subtema": "comparacion",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿Cómo es el número de asociados en una cooperativa?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": ["Ilimitado", "Limitado", "De solo 2 personas", "De solo 1 persona"],
+      "correcta": "Ilimitado",
+      "explicacion_es": "Pueden ser socios todas las personas que lo deseen."
+    },
+    {
+      "id": "c12",
+      "subtema": "comparacion",
+      "tipo": "completar",
+      "pregunta_en": "En la empresa capitalista el número de socios es ______.",
+      "instruccion_es": "Escribe la palabra que falta.",
+      "respuesta": "limitado",
+      "aceptadas": [],
+      "explicacion_es": "En la cooperativa es ilimitado; en la capitalista, limitado.",
+      "pista_es": "Lo contrario de ilimitado"
+    },
+    {
+      "id": "c13",
+      "subtema": "comparacion",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿Quién administra la empresa capitalista?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": [
+        "Un número reducido de personas",
+        "Todos los socios por igual",
+        "El gobierno",
+        "Los clientes"
+      ],
+      "correcta": "Un número reducido de personas",
+      "explicacion_es": "En la cooperativa, en cambio, participan todos los socios."
+    },
+    {
+      "id": "c14",
+      "subtema": "comparacion",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "En la cooperativa, ¿qué buscan dar los socios?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": [
+        "Servicios y obtener beneficios",
+        "Solo ganancias para el dueño",
+        "Nada",
+        "Competencia entre ellos"
+      ],
+      "correcta": "Servicios y obtener beneficios",
+      "explicacion_es": "Buscan dar servicios y beneficiarse todos por igual."
+    },
+    {
+      "id": "c15",
+      "subtema": "comparacion",
+      "tipo": "verdadero_falso",
+      "pregunta_en": "Una empresa capitalista promueve la propiedad privada y la competencia.",
+      "instruccion_es": "¿Es verdadero o falso?",
+      "correcta": true,
+      "explicacion_es": "Verdadero: se basa en la propiedad privada y la competencia."
+    },
+    {
+      "id": "c16",
+      "subtema": "simbolo",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿Cuál es el símbolo del cooperativismo?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": ["El árbol de pino", "El águila harpía", "La flor del Espíritu Santo", "El balboa"],
+      "correcta": "El árbol de pino",
+      "explicacion_es": "El árbol de pino representa la perennidad, la perseverancia y la solidaridad."
+    },
+    {
+      "id": "c17",
+      "subtema": "simbolo",
+      "tipo": "completar",
+      "pregunta_en": "El árbol de pino representa la perennidad, la perseverancia y la ______.",
+      "instruccion_es": "Escribe la palabra que falta.",
+      "respuesta": "solidaridad",
+      "aceptadas": [],
+      "explicacion_es": "Perennidad, perseverancia y solidaridad: los 3 pilares.",
+      "pista_es": "Empieza con s…, ayudar a otros"
+    },
+    {
+      "id": "c18",
+      "subtema": "simbolo",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿Qué simbolizan los dos pinos unidos?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": [
+        "La hermandad, la unión y la necesidad de un trabajo conjunto",
+        "La competencia",
+        "El dinero",
+        "La velocidad"
+      ],
+      "correcta": "La hermandad, la unión y la necesidad de un trabajo conjunto",
+      "explicacion_es": "Dos pinos unidos = trabajar juntos."
+    },
+    {
+      "id": "c19",
+      "subtema": "simbolo",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿Qué representa el círculo del símbolo del cooperativismo?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": [
+        "La eternidad, sin horizonte final",
+        "El dinero",
+        "La competencia",
+        "La velocidad"
+      ],
+      "correcta": "La eternidad, sin horizonte final",
+      "explicacion_es": "El círculo también representa el mundo que todo lo contiene."
+    },
+    {
+      "id": "c20",
+      "subtema": "simbolo",
+      "tipo": "completar",
+      "pregunta_en": "El fondo amarillo oro del símbolo recrea la idea del ______ como fuente de luz y de vida.",
+      "instruccion_es": "Escribe la palabra que falta.",
+      "respuesta": "Sol",
+      "aceptadas": ["sol"],
+      "explicacion_es": "El amarillo oro representa al Sol.",
+      "pista_es": "Brilla de día ☀️"
+    },
+    {
+      "id": "c21",
+      "subtema": "simbolo",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿Con qué se asemeja el color verde oscuro del símbolo?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": [
+        "Al color de la clorofila, principio vital de la naturaleza",
+        "Con el oro",
+        "Con el mar",
+        "Con el fuego"
+      ],
+      "correcta": "Al color de la clorofila, principio vital de la naturaleza",
+      "explicacion_es": "La clorofila da color verde a las plantas y les da vida."
+    },
+    {
+      "id": "c22",
+      "subtema": "bandera",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿Qué palabra está inscrita en la nueva bandera del cooperativismo?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": ["COOP", "ANAGAN", "SIP", "PAZ"],
+      "correcta": "COOP",
+      "explicacion_es": "La bandera nueva tiene inscrita la palabra COOP."
+    },
+    {
+      "id": "c23",
+      "subtema": "bandera",
+      "tipo": "completar",
+      "pregunta_en": "El Congreso Nacional de Cooperativas cambió la bandera el 6 de ______ de 2014.",
+      "instruccion_es": "Escribe la palabra que falta.",
+      "respuesta": "diciembre",
+      "aceptadas": [],
+      "explicacion_es": "El 6 de diciembre de 2014 se decidió el cambio.",
+      "pista_es": "Es el último mes del año"
+    },
+    {
+      "id": "c24",
+      "subtema": "bandera",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿En qué país se propuso esta bandera, en el Congreso Mundial de Cooperativas?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": ["Canadá", "Panamá", "Egipto", "España"],
+      "correcta": "Canadá",
+      "explicacion_es": "Se propuso en Quebec, Canadá."
+    },
+    {
+      "id": "c25",
+      "subtema": "bandera",
+      "tipo": "completar",
+      "pregunta_en": "Panamá adoptó la nueva bandera del cooperativismo el 20 de mayo de ______.",
+      "instruccion_es": "Escribe la palabra que falta.",
+      "respuesta": "2022",
+      "aceptadas": [],
+      "explicacion_es": "El 20 de mayo de 2022 Panamá la adoptó.",
+      "pista_es": "Un año reciente, entre 2020 y 2023"
+    },
+    {
+      "id": "c26",
+      "subtema": "bandera",
+      "tipo": "completar",
+      "pregunta_en": "Los valores de la bandera son Solidaridad, Ayuda mutua, Responsabilidad, Equidad, Igualdad y ______.",
+      "instruccion_es": "Escribe la palabra que falta.",
+      "respuesta": "Democracia",
+      "aceptadas": ["democracia"],
+      "explicacion_es": "Son 6 valores: Solidaridad, Ayuda mutua, Responsabilidad, Equidad, Igualdad y Democracia.",
+      "pista_es": "Decidir entre todos"
+    },
+    {
+      "id": "c27",
+      "subtema": "bandera",
+      "tipo": "verdadero_falso",
+      "pregunta_en": "La Solidaridad es uno de los valores cooperativos de la bandera.",
+      "instruccion_es": "¿Es verdadero o falso?",
+      "correcta": true,
+      "explicacion_es": "Verdadero: Solidaridad es el primer valor de la lista."
+    },
+    {
+      "id": "c28",
+      "subtema": "glosario",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿Qué es un agiotista?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": [
+        "Persona que presta dinero con intereses excesivos",
+        "Persona que siembra la tierra",
+        "Persona que vende pescado",
+        "Persona que cría ganado"
+      ],
+      "correcta": "Persona que presta dinero con intereses excesivos",
+      "explicacion_es": "También se le llama usurero."
+    },
+    {
+      "id": "c29",
+      "subtema": "glosario",
+      "tipo": "completar",
+      "pregunta_en": "Al agiotista también se le llama ______.",
+      "instruccion_es": "Escribe la palabra que falta.",
+      "respuesta": "usurero",
+      "aceptadas": [],
+      "explicacion_es": "Agiotista = usurero.",
+      "pista_es": "Empieza con u…"
+    },
+    {
+      "id": "c30",
+      "subtema": "glosario",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿Qué es el crédito?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": [
+        "La cantidad de dinero u otro medio de pago que una persona o entidad bancaria presta a otro, bajo determinadas condiciones de devolución",
+        "La bandera del cooperativismo",
+        "El símbolo del árbol de pino",
+        "Un tipo de examen"
+      ],
+      "correcta": "La cantidad de dinero u otro medio de pago que una persona o entidad bancaria presta a otro, bajo determinadas condiciones de devolución",
+      "explicacion_es": "El crédito es dinero prestado que hay que devolver."
+    },
+    {
+      "id": "c31",
+      "subtema": "glosario",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿Qué es la equidad?",
+      "instruccion_es": "Lee la pregunta y elige la respuesta correcta.",
+      "opciones": [
+        "Justicia e imparcialidad en un trato o reparto",
+        "Un tipo de bandera",
+        "Un animal de granja",
+        "Un producto agrícola"
+      ],
+      "correcta": "Justicia e imparcialidad en un trato o reparto",
+      "explicacion_es": "Equidad = repartir con justicia."
+    },
+    {
+      "id": "c32",
+      "subtema": "glosario",
+      "tipo": "completar",
+      "pregunta_en": "Los ______ son la parte de la producción que sobra una vez cubiertas las necesidades básicas.",
+      "instruccion_es": "Escribe la palabra que falta.",
+      "respuesta": "excedentes",
+      "aceptadas": ["excedente"],
+      "explicacion_es": "Excedentes = lo que sobra, y se reparte entre los asociados.",
+      "pista_es": "Empieza con exc…"
+    },
+    {
+      "id": "c33",
+      "subtema": "comparacion",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "La maestra pregunta: ¿Qué diferencia hay entre una empresa cooperativa y una capitalista? ¿Cuál es la respuesta MÁS COMPLETA?",
+      "instruccion_es": "Lee las 4 respuestas y elige la MÁS completa (con 3 oraciones).",
+      "opciones": [
+        "Son diferentes.",
+        "Una cooperativa es mejor.",
+        "En la cooperativa las personas tienen voz y voto y el número de socios es ilimitado. Se gobierna con la participación de todos. En la capitalista no tienen voz ni voto y el socio mayor busca ganancias.",
+        "No sé."
+      ],
+      "correcta": "En la cooperativa las personas tienen voz y voto y el número de socios es ilimitado. Se gobierna con la participación de todos. En la capitalista no tienen voz ni voto y el socio mayor busca ganancias.",
+      "explicacion_es": "La respuesta completa compara varios puntos, no solo uno."
+    },
+    {
+      "id": "c34",
+      "subtema": "concepto",
+      "tipo": "opcion_multiple",
+      "pregunta_en": "¿Qué es el cooperativismo y para qué sirve? ¿Cuál es la respuesta MÁS COMPLETA?",
+      "instruccion_es": "Lee las 4 respuestas y elige la MÁS completa (con 3 oraciones).",
+      "opciones": [
+        "Es una cooperativa.",
+        "El cooperativismo es una herramienta que une a comunidades y grupos humanos para lograr el bien común. Busca desarrollar la cooperación, la igualdad y el trabajo en equipo. Por ejemplo, reparte los excedentes según el esfuerzo de cada asociado.",
+        "Sirve para ganar dinero.",
+        "Es algo del colegio."
+      ],
+      "correcta": "El cooperativismo es una herramienta que une a comunidades y grupos humanos para lograr el bien común. Busca desarrollar la cooperación, la igualdad y el trabajo en equipo. Por ejemplo, reparte los excedentes según el esfuerzo de cada asociado.",
+      "explicacion_es": "La respuesta completa responde, explica los valores y da un ejemplo."
+    }
+  ],
+  "vocabulario": [
+    { "en": "cooperativismo", "es": "unirse para lograr el bien común", "aceptadas": [] },
+    { "en": "asociado", "es": "persona que forma parte de una cooperativa", "aceptadas": ["socio"] },
+    { "en": "excedente", "es": "lo que sobra, repartido según el esfuerzo", "aceptadas": ["excedentes"] },
+    { "en": "agiotista", "es": "persona que presta dinero con intereses excesivos", "aceptadas": ["usurero"] },
+    { "en": "crédito", "es": "dinero que se presta bajo condiciones de devolución", "aceptadas": ["credito"] },
+    { "en": "equidad", "es": "justicia e imparcialidad en un reparto", "aceptadas": [] },
+    { "en": "COOP", "es": "palabra inscrita en la bandera del cooperativismo", "aceptadas": ["coop"] },
+    { "en": "árbol de pino", "es": "símbolo del cooperativismo", "aceptadas": ["pino"] }
+  ]
+}
