@@ -1,0 +1,85 @@
+{
+  "tipo": "tema",
+  "id": "chino-b1l9",
+  "materia": "Chino Mandarín",
+  "titulo": "Lesson 9: Where Is the Toy?",
+  "titulo_es": "Lección 9: ¿Dónde está el juguete?",
+  "idioma": "en",
+  "fecha_examen": "2026-12-07",
+  "preguntas_por_ronda": 15,
+  "subtemas": ["vocabulario", "posicion", "frases", "concepto"],
+  "resumen": [
+    { "en": "PART 1: Asking where something is", "es": "PARTE 1: Preguntar dónde está algo", "emoji": "🟦" },
+    { "en": "哪裡 nǎlǐ (NA-li) = where. 在 zài (DZAI) = to be located at.", "es": "哪裡 nǎlǐ (se dice NA-li) = dónde. 在 zài (se dice DZAI) = estar ubicado en.", "emoji": "❓" },
+    { "en": "玩具在哪裡？Wánjù zài nǎlǐ? = Where is the toy?", "es": "Así se pregunta '¿Dónde está el juguete?' en chino.", "emoji": "🧸" },
+    { "en": "PART 2: Saying where things are (position words)", "es": "PARTE 2: Decir dónde están las cosas (palabras de posición)", "emoji": "🟩" },
+    { "en": "上面 shàngmiàn (SHANG-mien) = on top of · 下面 xiàmiàn (SHIA-mien) = under", "es": "上面 shàngmiàn (SHANG-mien) = encima de · 下面 xiàmiàn (SHIA-mien) = debajo de", "emoji": "⬆️" },
+    { "en": "裡面 lǐmiàn (LI-mien) = inside · 外面 wàimiàn (WAI-mien) = outside", "es": "裡面 lǐmiàn (LI-mien) = adentro · 外面 wàimiàn (WAI-mien) = afuera", "emoji": "📦" },
+    { "en": "後面 hòumiàn (HOU-mien) = behind", "es": "後面 hòumiàn (HOU-mien) = detrás de", "emoji": "🔙" },
+    { "en": "PART 3: Saying there isn't any", "es": "PARTE 3: Decir que no hay o que no tienes algo", "emoji": "🟨" },
+    { "en": "沒有 méiyǒu (MEI-io) = there isn't / I don't have.", "es": "沒有 méiyǒu (MEI-io) = no hay / no tengo.", "emoji": "❌" },
+    { "en": "PART 4: Furniture and places", "es": "PARTE 4: Muebles y lugares", "emoji": "🟧" },
+    { "en": "桌子 zhuōzi (CHUO-tsz) = table · 沙發 shāfā (SHA-fa) = couch, sofa · 房間 fángjiān (FANG-chien) = room", "es": "桌子 zhuōzi (CHUO-tsz) = mesa · 沙發 shāfā (SHA-fa) = sofá · 房間 fángjiān (FANG-chien) = cuarto", "emoji": "🛋️" },
+    { "en": "PART 5: Other useful words", "es": "PARTE 5: Otras palabras útiles", "emoji": "🟥" },
+    { "en": "找 zhǎo (CHAO) = to look for · 都 dōu (DOU, como 'dough') = all, both · 去 qù (CHIU) = to go", "es": "找 zhǎo (CHAO) = buscar · 都 dōu (se dice DOU, como la masa de pan en inglés) = todos, ambos · 去 qù (CHIU) = ir", "emoji": "🔍" }
+  ],
+  "lecciones": [
+    {
+      "subtema": "posicion",
+      "emoji": "🧭",
+      "titulo": "Las 5 palabras de posición",
+      "pasos": [
+        "Piensa en una caja: arriba de la caja = shàngmiàn.",
+        "Debajo de la caja = xiàmiàn.",
+        "Adentro de la caja = lǐmiàn. Afuera de la caja = wàimiàn.",
+        "Detrás de la caja = hòumiàn."
+      ],
+      "ejemplo": "El gato está encima de la mesa → 貓在桌子上面 (Māo zài zhuōzi shàngmiàn).",
+      "truco": "Casi todas terminan en -miàn (面). Si escuchas '...mien' al final, es una palabra de posición."
+    },
+    {
+      "emoji": "🛡️",
+      "titulo": "Nunca en blanco / revisa antes de entregar",
+      "pasos": [
+        "Lee la palabra en chino y di la pronunciación en voz alta antes de responder.",
+        "Si no te acuerdas, piensa en el dibujo o la pista que aprendiste.",
+        "Responde todas las preguntas, aunque no estés 100% seguro."
+      ],
+      "truco": "No te preocupes si te cuesta: el chino es nuevo para ti. Cada práctica te ayuda a recordar un poquito más."
+    }
+  ],
+  "preguntas": [
+    { "id": "v1", "subtema": "vocabulario", "tipo": "opcion_multiple", "pregunta_en": "在 (zài) means…", "pregunta_es": "在 (zài) significa…", "instruccion_es": "Lee la palabra y elige el significado.", "opciones": ["to be located at / estar en", "to go / ir", "room / cuarto", "table / mesa"], "correcta": "to be located at / estar en", "explicacion_es": "在 zài (se dice DZAI) dice DÓNDE está algo." },
+    { "id": "v2", "subtema": "vocabulario", "tipo": "opcion_multiple", "pregunta_en": "哪裡 (nǎlǐ) means…", "pregunta_es": "哪裡 (nǎlǐ) significa…", "instruccion_es": "Lee la palabra y elige el significado.", "opciones": ["where / dónde", "behind / detrás", "to look for / buscar", "all / todos"], "correcta": "where / dónde", "explicacion_es": "哪裡 nǎlǐ (se dice NA-li) = dónde. '玩具在哪裡？' = '¿Dónde está el juguete?'" },
+    { "id": "v3", "subtema": "vocabulario", "tipo": "opcion_multiple", "pregunta_en": "沒有 (méiyǒu) means…", "pregunta_es": "沒有 (méiyǒu) significa…", "instruccion_es": "Lee la palabra y elige el significado.", "opciones": ["there isn't / no hay", "there is / sí hay", "where / dónde", "behind / detrás"], "correcta": "there isn't / no hay", "explicacion_es": "沒有 méiyǒu (MEI-io) = no hay, no tengo." },
+    { "id": "v4", "subtema": "vocabulario", "tipo": "completar", "pregunta_en": "找 (zhǎo) means 'to look for'. How do you say it? ______", "pregunta_es": "找 (zhǎo) significa 'buscar'. ¿Cómo se dice?", "instruccion_es": "Escribe la pronunciación (como suena).", "respuesta": "zhao", "aceptadas": ["zhǎo", "chao"], "explicacion_es": "找 zhǎo se dice parecido a 'CHAO' (como cuando te despides)." },
+    { "id": "v5", "subtema": "vocabulario", "tipo": "opcion_multiple", "pregunta_en": "桌子 (zhuōzi) means…", "pregunta_es": "桌子 (zhuōzi) significa…", "instruccion_es": "Lee la palabra y elige el significado.", "opciones": ["table / mesa", "couch / sofá", "room / cuarto", "toy / juguete"], "correcta": "table / mesa", "explicacion_es": "桌子 zhuōzi (CHUO-tsz) = mesa." },
+    { "id": "v6", "subtema": "vocabulario", "tipo": "opcion_multiple", "pregunta_en": "沙發 (shāfā) means…", "pregunta_es": "沙發 (shāfā) significa…", "instruccion_es": "Lee la palabra y elige el significado.", "opciones": ["couch, sofa / sofá", "table / mesa", "room / cuarto", "where / dónde"], "correcta": "couch, sofa / sofá", "explicacion_es": "沙發 shāfā (SHA-fa) = sofá. ¡Se parece un poco a 'sofá' en español!" },
+    { "id": "v7", "subtema": "vocabulario", "tipo": "opcion_multiple", "pregunta_en": "房間 (fángjiān) means…", "pregunta_es": "房間 (fángjiān) significa…", "instruccion_es": "Lee la palabra y elige el significado.", "opciones": ["room / cuarto", "table / mesa", "toy / juguete", "all / todos"], "correcta": "room / cuarto", "explicacion_es": "房間 fángjiān (FANG-chien) = cuarto, habitación." },
+    { "id": "v8", "subtema": "vocabulario", "tipo": "opcion_multiple", "pregunta_en": "都 (dōu) means…", "pregunta_es": "都 (dōu) significa…", "instruccion_es": "Lee la palabra y elige el significado.", "opciones": ["all, both / todos, ambos", "to go / ir", "where / dónde", "behind / detrás"], "correcta": "all, both / todos, ambos", "explicacion_es": "都 dōu (se dice como 'dou', parecido a 'dough' en inglés) = todos, ambos." },
+    { "id": "p1", "subtema": "posicion", "tipo": "opcion_multiple", "pregunta_en": "上面 (shàngmiàn) means…", "pregunta_es": "上面 (shàngmiàn) significa…", "instruccion_es": "Lee la palabra y elige el significado.", "opciones": ["on top of / encima de", "under / debajo de", "inside / adentro", "behind / detrás"], "correcta": "on top of / encima de", "explicacion_es": "上面 shàngmiàn (SHANG-mien) = encima de." },
+    { "id": "p2", "subtema": "posicion", "tipo": "opcion_multiple", "pregunta_en": "下面 (xiàmiàn) means…", "pregunta_es": "下面 (xiàmiàn) significa…", "instruccion_es": "Lee la palabra y elige el significado.", "opciones": ["under / debajo de", "on top of / encima de", "outside / afuera", "where / dónde"], "correcta": "under / debajo de", "explicacion_es": "下面 xiàmiàn (SHIA-mien) = debajo de." },
+    { "id": "p3", "subtema": "posicion", "tipo": "opcion_multiple", "pregunta_en": "裡面 (lǐmiàn) means…", "pregunta_es": "裡面 (lǐmiàn) significa…", "instruccion_es": "Lee la palabra y elige el significado.", "opciones": ["inside / adentro", "outside / afuera", "behind / detrás", "on top of / encima de"], "correcta": "inside / adentro", "explicacion_es": "裡面 lǐmiàn (LI-mien) = adentro." },
+    { "id": "p4", "subtema": "posicion", "tipo": "opcion_multiple", "pregunta_en": "外面 (wàimiàn) means…", "pregunta_es": "外面 (wàimiàn) significa…", "instruccion_es": "Lee la palabra y elige el significado.", "opciones": ["outside / afuera", "inside / adentro", "under / debajo", "all / todos"], "correcta": "outside / afuera", "explicacion_es": "外面 wàimiàn (WAI-mien) = afuera." },
+    { "id": "p5", "subtema": "posicion", "tipo": "opcion_multiple", "pregunta_en": "後面 (hòumiàn) means…", "pregunta_es": "後面 (hòumiàn) significa…", "instruccion_es": "Lee la palabra y elige el significado.", "opciones": ["behind / detrás", "on top of / encima de", "inside / adentro", "where / dónde"], "correcta": "behind / detrás", "explicacion_es": "後面 hòumiàn (HOU-mien) = detrás de." },
+    { "id": "p6", "subtema": "posicion", "tipo": "unir", "pregunta_en": "Match the Chinese position word with its meaning.", "pregunta_es": "Une la palabra china de posición con su significado.", "instruccion_es": "Une cada palabra con su significado.", "pares": [ {"izquierda": "上面 shàngmiàn", "derecha": "encima de"}, {"izquierda": "下面 xiàmiàn", "derecha": "debajo de"}, {"izquierda": "裡面 lǐmiàn", "derecha": "adentro"}, {"izquierda": "外面 wàimiàn", "derecha": "afuera"}, {"izquierda": "後面 hòumiàn", "derecha": "detrás"} ], "explicacion_es": "Todas terminan en -面 miàn: ¡son las 5 palabras de posición de la lección!" },
+    { "id": "f1", "subtema": "frases", "tipo": "completar", "pregunta_en": "How do you ask 'Where is the toy?' in Chinese? Wánjù ______ nǎlǐ?", "pregunta_es": "¿Cómo preguntas '¿Dónde está el juguete?' en chino? Wánjù ______ nǎlǐ?", "instruccion_es": "Escribe la palabra que falta (en pinyin).", "respuesta": "zai", "aceptadas": ["zài"], "explicacion_es": "玩具在哪裡？Wánjù zài nǎlǐ? = ¿Dónde está el juguete? Usas 在 zài para decir 'está en/ubicado'." },
+    { "id": "f2", "subtema": "frases", "tipo": "opcion_multiple", "pregunta_en": "If the toy is UNDER the table, which word do you use?", "pregunta_es": "Si el juguete está DEBAJO de la mesa, ¿qué palabra usas?", "instruccion_es": "Elige la palabra de posición correcta.", "opciones": ["下面 xiàmiàn", "上面 shàngmiàn", "外面 wàimiàn", "後面 hòumiàn"], "correcta": "下面 xiàmiàn", "explicacion_es": "下面 xiàmiàn = debajo de. 'El juguete está debajo de la mesa' = 玩具在桌子下面。" },
+    { "id": "c1", "subtema": "concepto", "tipo": "verdadero_falso", "pregunta_en": "沒有 (méiyǒu) means 'yes, I have it'.", "pregunta_es": "沒有 (méiyǒu) significa 'sí, lo tengo'.", "correcta": false, "explicacion_es": "¡Falso! 沒有 méiyǒu significa 'no hay' o 'no tengo'." },
+    { "id": "c2", "subtema": "concepto", "tipo": "verdadero_falso", "pregunta_en": "Most position words in this lesson end in -miàn (面).", "pregunta_es": "La mayoría de las palabras de posición de esta lección terminan en -miàn (面).", "correcta": true, "explicacion_es": "¡Verdadero! shàngmiàn, xiàmiàn, lǐmiàn, wàimiàn y hòumiàn todas terminan en 面 miàn." }
+  ],
+  "vocabulario": [
+    { "en": "zài", "es": "estar en / ubicado en", "aceptadas": ["estar en"], "ejemplo_en": "Wánjù zài nǎlǐ?", "ejemplo_es": "¿Dónde está el juguete?" },
+    { "en": "nǎlǐ", "es": "dónde", "aceptadas": [], "ejemplo_en": "Nǎlǐ?", "ejemplo_es": "¿Dónde?" },
+    { "en": "méiyǒu", "es": "no hay / no tengo", "aceptadas": [], "ejemplo_en": "Méiyǒu.", "ejemplo_es": "No hay." },
+    { "en": "shàngmiàn", "es": "encima de", "aceptadas": [], "ejemplo_en": "zài zhuōzi shàngmiàn", "ejemplo_es": "encima de la mesa" },
+    { "en": "xiàmiàn", "es": "debajo de", "aceptadas": [], "ejemplo_en": "zài zhuōzi xiàmiàn", "ejemplo_es": "debajo de la mesa" },
+    { "en": "lǐmiàn", "es": "adentro", "aceptadas": [], "ejemplo_en": "zài fángjiān lǐmiàn", "ejemplo_es": "adentro del cuarto" },
+    { "en": "wàimiàn", "es": "afuera", "aceptadas": [], "ejemplo_en": "zài wàimiàn", "ejemplo_es": "afuera" },
+    { "en": "hòumiàn", "es": "detrás de", "aceptadas": [], "ejemplo_en": "zài shāfā hòumiàn", "ejemplo_es": "detrás del sofá" },
+    { "en": "zhuōzi", "es": "mesa", "aceptadas": [], "ejemplo_en": "zhuōzi", "ejemplo_es": "la mesa" },
+    { "en": "shāfā", "es": "sofá", "aceptadas": [], "ejemplo_en": "shāfā", "ejemplo_es": "el sofá" },
+    { "en": "fángjiān", "es": "cuarto", "aceptadas": ["habitación"], "ejemplo_en": "fángjiān", "ejemplo_es": "el cuarto" },
+    { "en": "zhǎo", "es": "buscar", "aceptadas": [], "ejemplo_en": "zhǎo wánjù", "ejemplo_es": "buscar el juguete" }
+  ]
+}
