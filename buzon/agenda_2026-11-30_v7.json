@@ -83,10 +83,38 @@
             "titulo": "1. Completa la tabla",
             "texto": "Copia estas palabras en la tabla de tu libro (una por columna, debajo del ejemplo que ya está).",
             "tabla": [
-              ["auto", "bio", "photo", "graph", "-en", "-ic"],
-              ["autofocus", "biohazard", "photocopy", "pictograph", "soften", "athletic"],
-              ["automobile", "biology", "photograph", "paragraph", "widen", "comic"],
-              ["autograph", "biography", "photogenic", "graphite", "darken", "heroic"]
+              [
+                "auto",
+                "bio",
+                "photo",
+                "graph",
+                "-en",
+                "-ic"
+              ],
+              [
+                "autofocus",
+                "biohazard",
+                "photocopy",
+                "pictograph",
+                "soften",
+                "athletic"
+              ],
+              [
+                "automobile",
+                "biology",
+                "photograph",
+                "paragraph",
+                "widen",
+                "comic"
+              ],
+              [
+                "autograph",
+                "biography",
+                "photogenic",
+                "graphite",
+                "darken",
+                "heroic"
+              ]
             ]
           },
           {
@@ -115,10 +143,22 @@
             "titulo": "1. Completa la tabla",
             "texto": "Copia estas palabras en la tabla de tu libro.",
             "tabla": [
-              ["-or", "-ist"],
-              ["actor", "artist"],
-              ["doctor", "dentist"],
-              ["visitor", "scientist"]
+              [
+                "-or",
+                "-ist"
+              ],
+              [
+                "actor",
+                "artist"
+              ],
+              [
+                "doctor",
+                "dentist"
+              ],
+              [
+                "visitor",
+                "scientist"
+              ]
             ]
           },
           {
@@ -433,57 +473,57 @@
       "en_casa": [
         "Repasar un ratito con las respuestas de abajo (págs. 351, 381 a 388, y 501 a 503 del libro)."
       ],
-      "detalle": "Páginas sueltas del libro que Killian ya había empezado a responder (Topic 11 pág. 351, Topic 12 págs. 381-388, y Lección 16-1 'Multiplying by Tens' págs. 501-503): patrones de la tabla de sumar, ecuaciones de multiplicar/dividir con número escondido, y multiplicar por decenas. Van en orden de página para que Killian las copie sin confundirse.",
+      "detalle": "Páginas sueltas del libro (en inglés) que Killian ya había empezado a responder (Topic 11 pág. 351, Topic 12 págs. 381-388, y Lección 16-1 'Multiplying by Tens' págs. 501-503). Las respuestas de abajo van directo, en inglés, listas para copiar en la línea de cada pregunta, en orden de página.",
       "copiar": {
-        "instrucciones_mama": "✅ Ya revisé la foto clara de la página 383: Killian había marcado la D, pero la que NO es verdadera es la C (la D sí es verdadera). Está bien que se haya confundido — las dos opciones se parecen mucho a primera vista. Cuando lo corrijas con él, explícale con cariño: en la D, 9×3+9×3 = 27+27 = 54, que es igual a 9×6=54 (por eso SÍ es verdadera); en la C, 2×6+4×6 = 12+24 = 36, que NO es igual a 4×6=24 (por eso ésa es la que no es verdadera). Todo lo demás ya está revisado y lo puede copiar directo.",
+        "instrucciones_mama": "Corregido: ahora cada respuesta es la que va directo en la línea del libro (en inglés, como está el libro), sin ejemplos ni explicaciones para que él las resuelva solo. Pregunta 5 de la página 383: la respuesta es la C.",
         "partes": [
           {
-            "titulo": "Página 351 (Topic 11)",
-            "texto": "1. En la tabla de sumar, fíjate solo en las filas y columnas de números pares (0, 2, 4, 6, 8): todas las sumas de adentro son pares. Por ejemplo: 2+4=6, 4+6=10, 6+8=14.\n2. El mismo resultado aparece dos veces en la tabla, una arriba y otra abajo de la diagonal (por ejemplo 1+3=4 y 3+1=4). Tiene sentido porque al sumar, el orden no importa: cambia el orden de los números y el resultado es igual."
+            "titulo": "Page 351 (Topic 11)",
+            "texto": "1. Shade or circle only the sums where both numbers added are even (rows and columns 0, 2, 4, 6, 8). All of those sums are even: 2+4=6, 4+6=10, 6+8=14.\n2. The same sum shows up twice, once above the diagonal line and once below it (example: 1+3=4 and 3+1=4). This makes sense because when you add two numbers, changing their order does not change the sum."
           },
           {
-            "titulo": "Página 381 (Topic 12)",
-            "texto": "1. Si escojo el número 5: 5×5=25 y 5×5=25. Los dos lados dan igual sin importar qué número escoja, porque al multiplicar se puede cambiar el orden (número×5 = 5×número). (Ya lo tenías bien: 25=25 ✓)\n2. 6×3=18; 4×3=12; 2×3=6 (12+6=18). (Ya lo tenías bien ✓)"
+            "titulo": "Page 381 (Topic 12)",
+            "texto": "1. 5×5=25 and 5×5=25. Both sides equal 25 no matter what number is picked, because you can switch the order of the numbers being multiplied.\n2. 6×3=18; 4×3=12; 2×3=6"
           },
           {
-            "titulo": "Página 382 (Topic 12)",
-            "texto": "3. Escoge el número 4 para los dos cuadritos: 4×4=16 y 4×4=16. (Ya lo tenías bien: 16 ✓)\n4. La respuesta es la D. (Ya la tenías bien ✓)\n5. Esta pregunta sigue en la página 383."
+            "titulo": "Page 382 (Topic 12)",
+            "texto": "3. 4 and 4; 4×4=16\n4. D\n5. (continues on page 383)"
           },
           {
-            "titulo": "Página 383 (Topic 12)",
-            "texto": "5. La respuesta es la C) 4×6=2×6+4×6, porque esa es la que NO es verdadera: 4×6=24, pero 2×6+4×6=12+24=36 (no da 24). Las otras tres sí son verdaderas: A) 5×7=35=7×5 ✓, B) 3×8=24=8×3 ✓, D) 9×6=54 y 9×3+9×3=27+27=54 ✓ (esta se parece mucho a la C, por eso es fácil confundirlas, ¡pero esta sí es verdadera!).\n6. 9×4=36. (Ya lo tenías bien ✓) Historia: 'Hay 9 bolsas con 4 manzanas cada una. ¿Cuántas manzanas hay en total?' 9×4=36 manzanas."
+            "titulo": "Page 383 (Topic 12)",
+            "texto": "5. C\n6. 36"
           },
           {
-            "titulo": "Página 384 (Topic 12)",
-            "texto": "7. 48=8×6. (Ya lo tenías bien: 8 ✓) Historia: 'Killian tiene 48 estampillas y las reparte en 6 grupos iguales. ¿Cuántas hay en cada grupo?' 48 es el total, 6 es el número de grupos, 8 es cuántas hay en cada grupo.\n8. 36=6×6. (Ya lo tenías bien: 6 ✓) Historia 1: 'Hay 6 cajas con 6 lápices cada una. ¿Cuántos lápices hay en total?' Historia 2: 'Killian tiene 36 tarjetas y las reparte en grupos de 6. ¿Cuántos grupos hay?' Las dos funcionan porque 6×6=36 de cualquier forma que lo pienses."
+            "titulo": "Page 384 (Topic 12)",
+            "texto": "7. 8\n8. 6"
           },
           {
-            "titulo": "Página 385 (Topic 12)",
-            "texto": "9. 28÷4=7. (Ya lo tenías bien: 4 ✓) Historia: 'Mamá tiene 28 galletas y las reparte en partes iguales entre 4 niños. ¿Cuántas galletas recibe cada niño?'\n10. Es útil escribir una historia como ecuación porque convierte el problema en números fáciles de resolver, ayuda a decidir si hay que multiplicar o dividir, y a comprobar que la respuesta tiene sentido."
+            "titulo": "Page 385 (Topic 12)",
+            "texto": "9. 4\n10. It turns the problem into numbers, which makes it easier to solve and to check if the answer makes sense."
           },
           {
-            "titulo": "Página 386 (Topic 12)",
-            "texto": "11. La respuesta es la C: había 6 personas compartiendo borradores y cada una recibió 3; la pregunta es cuántos había en total.\n12. 7×8=56. (Ya lo tenías bien: 7 ✓)\n13. 24÷3=8. (Ya lo tenías bien: 3 ✓)"
+            "titulo": "Page 386 (Topic 12)",
+            "texto": "11. C\n12. 7\n13. 3"
           },
           {
-            "titulo": "Página 387 (Topic 12)",
-            "texto": "14. Ecuación con número escondido: 5×▢=30. Modelo: dibuja 5 grupos con 6 puntos cada uno.\n15. El número que falta es 6, porque 5×6=30. El modelo ayuda porque al contar cuántos hay en cada grupo se llega a 30.\n16. La respuesta es la D: en las opciones A, B y C el número que falta es 7; en la D es 9."
+            "titulo": "Page 387 (Topic 12)",
+            "texto": "14. 5×6=30\n15. 6\n16. D"
           },
           {
-            "titulo": "Página 388 (Topic 12)",
-            "texto": "17. Tres ecuaciones donde el número escondido sea siempre 4: 3×▢=12 ; ▢×5=20 ; 1×4=▢\n18. Se parecen en que las tres tienen 4 como número escondido y son multiplicaciones. Se diferencian en que el número que falta está en un lugar distinto cada vez (a veces es un factor, a veces es el resultado), y los números que sí se conocen son distintos en cada una."
+            "titulo": "Page 388 (Topic 12)",
+            "texto": "17. 3×4=12 ; 4×5=20 ; 1×4=4\n18. Alike: all three have 4 as the unknown number, and they are all multiplication equations. Different: the unknown number is in a different spot each time (sometimes a factor, sometimes the product), and the numbers that are known are different in each one."
           },
           {
-            "titulo": "Página 501 (Lección 16-1, Journal)",
-            "texto": "Lo que aprendí: cuando multiplico un número por una decena (como 30, 60 u 80), puedo multiplicar primero sin el cero y después agregar el cero al final. Por ejemplo: 3×8=24, entonces 3×80=240."
+            "titulo": "Page 501 (Lesson 16-1, Journal)",
+            "texto": "When you multiply a number by a multiple of ten, you can multiply the numbers without the zero first, then add the zero back at the end. Example: 3×8=24, so 3×80=240."
           },
           {
-            "titulo": "Página 502 (Lección 16-1)",
-            "texto": "1. 8×60=480, la A. (Ya lo tenías bien ✓)\n2. La que es mayor que 300 es la D) 5×70=350.\n3. Modelo de 3×80=240: dibuja 3 filas de 8 barras de diez (3 grupos de 8 decenas)."
+            "titulo": "Page 502 (Lesson 16-1)",
+            "texto": "1. A\n2. D\n3. 3×80=240"
           },
           {
-            "titulo": "Página 503 (Lección 16-1)",
-            "texto": "4. Sí es posible. Por ejemplo 40×3=120, que ya tiene tres cifras. Esto pasa cuando el resultado de los números sin el cero (4×3=12) es 10 o más; al agregarle el cero, el resultado llega a tener tres cifras.\n5. Ejemplo: 'Hay 4 cajas con 90 lápices cada una. ¿Cuántos lápices hay en total?' 4×90=360.\n6. Porque 30 termina en cero, y un número multiplicado por una decena (que termina en 0) siempre da un resultado que también termina en 0 — nunca puede terminar en 2."
+            "titulo": "Page 503 (Lesson 16-1)",
+            "texto": "4. Yes. Example: 40×3=120, which has three digits.\n5. 4×90=360\n6. 30 ends in zero, so a number times 30 always ends in zero too — it can never end in 2."
           }
         ]
       }
